@@ -33,4 +33,4 @@ struct Rectangle {
 let MyRect = Rectangle(width: 100, height: 100)
 MyRect.scaleBy(3)
 ```
-Ошибка компиляции
+Ошибка компиляции, потому что мы пытаемся константную переменную изменить
