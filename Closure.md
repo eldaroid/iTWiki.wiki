@@ -1,5 +1,6 @@
 retain cycle:
-1.```
+1.
+```
 class TeamMember {
   var closure: (() -> ())?
   func method(closure: () -> ()?) {
