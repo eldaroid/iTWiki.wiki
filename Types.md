@@ -1,4 +1,4 @@
-Any & AnyObject are special types
+# Any & AnyObject are special types
 Эти типы обычно использовались для совместимости со старыми интерфейсами Objective-C API.
 Переменные типа Any может содержать что-то любого типа (AnyObject содержит только классы).
 Swift - сильно типизированный язык, поэтому вы не можете вызвать метод на Any.
@@ -20,3 +20,7 @@ if let cvc = vc as? ConcentrationViewController {
 cvc. flipCard(…) // this is okay
 ```
 Это называется "Downcasting".
+# Интересный класс в Foundation - NsObject. 
+NsObject - это корневой класс всех классов из OBJ-c. Все вещи, такие как UIViewController, все классы UIKit, все те вещи, которые были разработаны в ONj-c мире и совместимы до сих пор с OBj-c. Их корневой класс, вещь, от которой они унаследовали в конце концов на вершине, является NSObject, потому что часть RUNTIME была встроена в этот класс, а не находится в реальном времени выполнения, как это происходит в SWIFT(because some of RUNTIME was built into this class rather than being in the actual runtime like it is in SWIFT).
+
+Вторым интересным классом является NSNumber, в OBJ-c, когда вы передаете числа вокруг, вы на самом деле передаете их с помощью этого класса (ссылочного типа). Так что если вы хотите передать что-то объектно-ориентированным способом, вам нужно передать этот NSNumber. Он представляет собой любой вид чисел:  floating point, integer, anything. Это что-то вроде generic number holder, даже boolean. You can it to swift types like this: photo of lecture_NSNumber
