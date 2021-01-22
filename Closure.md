@@ -1,4 +1,5 @@
 retain cycle:
+
 1.
 ```
 class TeamMember {
