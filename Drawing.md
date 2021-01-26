@@ -9,16 +9,16 @@ Then you are gonna set a bunch of drawing attributes (line widths, textures, col
 
 UIBezierPath does the same thing, it just does a lot of it under the covers but it has methods for settings line with, and things like that.
 
-[lecture6.1]()
+![lecture6.1](https://github.com/eldaroid/pictures/blob/master/Swift/lecture6.1.png)
 
 
 2. 
-[lecture6.2]()
+![lecture6.2](https://github.com/eldaroid/pictures/blob/master/Swift/lecture6.2.png)
 Close my path - method of UIBezierPath, which draws a line back to where you started, whatever that was.
 
 Now kind of been tricking you because you'd look at this and it looks like as i called this it draws on the screen, but no. I just wanted to kind of give you visualization what is  going on. In fact, when i did all that, nothing happend. All i was doing was building his UIBezierPath object up. If i wanna appear on screen i have to set my drawing attributes and tell it to stroke(обводка) or fill.
 Like this:
-[lecture6.4]()
+![lecture6.4](https://github.com/eldaroid/pictures/blob/master/Swift/lecture6.4.png)
 
 
 
