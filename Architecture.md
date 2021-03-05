@@ -6,7 +6,7 @@ MVC - архитектура вашего приложения. Единстве
 * V (View) - объекты класса UIView, которые могут быть представлены многими его подклассами. VIEW используется CONTROLIER для отображения данных.
 * C (Controller) - объект отвечающий за то, как будут отображаться данные, то есть он берет MODEL и использует ее для отображения данных, контроллер отвечает за то, как будут отображаться данные
 
-MVC
+![alt](https://github.com/eldaroid/pictures/blob/master/Swift/MVC-1.jpg))
 
 # MVVM [Model-View-ViewModel](https://www.toptal.com/ios/swift-tutorial-introduction-to-mvvm#:~:text=MVVM%20To%20the%20Rescue) (представлен Microsoft в 2005г.)
 
@@ -14,15 +14,15 @@ MVC
 
 Наш Controller присоединяется к View:
 
-MVVM
+![alt text](https://github.com/eldaroid/pictures/blob/master/Swift/MVVM.jpg)
 
 Появляется ViewModel:
 
-MVVM2
+![alt text](https://github.com/eldaroid/pictures/blob/master/Swift/MVVM2.jpg)
 
 Наш Controller становится единым центром с View:
 
-MVVM3
+![alt text](https://github.com/eldaroid/pictures/blob/master/Swift/MVVM3.jpg)
 
 Таким образом, View (controller) содержит ViewModel, а ViewModel содержит Model.
 
