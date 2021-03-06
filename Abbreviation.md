@@ -1,11 +1,11 @@
-Метод - numberOfRow: 
+Свойство - numberOfRow: 
 ```
 protocol TableViewViewModelType {
     var numberOfRow: Int { get }
 }
 ```
 
-Свойство - numberOfRow:
+Метод - numberOfRow:
 
 ```
 protocol TableViewViewModelType {
