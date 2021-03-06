@@ -1,11 +1,16 @@
 Метод - numberOfRow: 
-```protocol TableViewViewModelType {
+```
+protocol TableViewViewModelType {
     var numberOfRow: Int { get }
     func cellViewModel(forIndexPath indexPath: IndexPath) -> TableViewCellViewModelType?
-}```
+}
+```
 
 Свойство - numberOfRow:
-```protocol TableViewViewModelType {
+
+```
+protocol TableViewViewModelType {
     func numberOfRow() -> Int
     func cellViewModel(forIndexPath indexPath: IndexPath) -> TableViewCellViewModelType?
-}```
+}
+```
