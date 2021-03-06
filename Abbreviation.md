@@ -2,7 +2,6 @@
 ```
 protocol TableViewViewModelType {
     var numberOfRow: Int { get }
-    func cellViewModel(forIndexPath indexPath: IndexPath) -> TableViewCellViewModelType?
 }
 ```
 
@@ -11,6 +10,5 @@ protocol TableViewViewModelType {
 ```
 protocol TableViewViewModelType {
     func numberOfRow() -> Int
-    func cellViewModel(forIndexPath indexPath: IndexPath) -> TableViewCellViewModelType?
 }
 ```
