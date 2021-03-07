@@ -13,4 +13,4 @@ protocol TableViewViewModelType {
 }
 ```
 
-data buinding решает проблему обновления данных, которую решает SwiftUI
+data buinding решает проблему обновления данных, которую решает SwiftUI. То есть data buinding - это имплементация 
