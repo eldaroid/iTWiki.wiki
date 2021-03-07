@@ -12,3 +12,5 @@ protocol TableViewViewModelType {
     func numberOfRow() -> Int
 }
 ```
+
+data buinding решает проблему обновления данных, которую решает SwiftUI
