@@ -14,7 +14,7 @@ class MyClass{
 let obj = MyClass()
 obj.price // 9.99
 obj.id // 5
-obj.typeProperty // nothing
+obj.typeProperty // error
 
 MyClass.typeProperty // "API_KEY"
 MyClass.instancesOfMyClass // 0
