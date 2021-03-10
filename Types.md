@@ -1,3 +1,25 @@
+# static let and let
+static - определяет область видимости (т.е. текущую переменную можно увидеть только изнутри этого класса)
+let - определяет неизменчивость переменной:
+
+```
+class MyClass{
+    static let typeProperty = "API_KEY"
+    static var instancesOfMyClass = 0
+    var price = 9.99
+    let id = 5
+
+}
+
+let obj = MyClass()
+obj.price // 9.99
+obj.id // 5
+obj.typeProperty // nothing
+
+MyClass.typeProperty // "API_KEY"
+MyClass.instancesOfMyClass // 0
+```
+
 # Any & AnyObject are special types
 Эти типы обычно использовались для совместимости со старыми интерфейсами Objective-C API.
 Переменные типа Any может содержать что-то любого типа (AnyObject содержит только классы).
