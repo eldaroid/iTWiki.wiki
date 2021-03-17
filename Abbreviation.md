@@ -1,11 +1,11 @@
-Свойство - numberOfRow: 
+*Свойство* - numberOfRow: 
 ```
 protocol TableViewViewModelType {
     var numberOfRow: Int { get }
 }
 ```
 
-Метод - numberOfRow:
+*Метод* - numberOfRow:
 
 ```
 protocol TableViewViewModelType {
@@ -13,4 +13,6 @@ protocol TableViewViewModelType {
 }
 ```
 
-data buinding решает проблему обновления данных, которую решает SwiftUI. То есть data buinding - это имплементация 
+*data buinding* решает проблему обновления данных, которую решает SwiftUI. То есть data buinding - это имплементация 
+
+*Экзмепляр класса*
