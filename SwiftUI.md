@@ -1,5 +1,16 @@
 ## NavigationLink
 
+Код: 
+
+```
+var body: some View {
+    NavigationView {
+               NavigationLink(destination: LandmarkDetail(landmark: landmark)) {
+                        LandmarkRow(landmark: landmark)
+                    }
+}
+```
+
 Для того, чтобы при нажатии на button можно было переключиться на новую MVC, мы создаем NavigationLink
 
 ![](https://github.com/eldaroid/pictures/blob/master/Swift/SwiftUI.png)
@@ -12,3 +23,4 @@
 
 ![](https://github.com/eldaroid/pictures/blob/master/Swift/SwiftUI3.png)
 
+Таким образом, при нажатии на Turtle Rock мы переходим на развернутое его описание
