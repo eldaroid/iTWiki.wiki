@@ -33,4 +33,18 @@ struct Rectangle {
 let MyRect = Rectangle(width: 100, height: 100)
 MyRect.scaleBy(3)
 ```
-Ошибка компиляции, потому что мы пытаемся константную переменную изменить
+Ошибка компиляции, потому что мы пытаемся константную переменную изменить.
+
+---
+
+That not actually built into Swift or anything. All that does is look for this method. So any two, any class can use can do == as long as you implements this protocol. So this protocol is required to make the Hashable work, but it also makes the == operator work. 
+
+
+
+
+
+
+
+
+
+
