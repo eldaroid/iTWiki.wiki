@@ -21,8 +21,11 @@ protocol TableViewViewModelType {
 
 # (Non-modal view) Не Модальные окна
 
+- это просто карта например в приложениие Landmarks
+
 # (Modal Popups) Модальные всплывающие окна
 
+- это какие-либо всплывающие окна. Как например всплывающее окно при нажатии на edit в Landmarks
 
 
 
