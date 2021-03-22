@@ -28,3 +28,12 @@ var body: some View {
 ## @State 
 @State - это чтобы при нажатии сохранялись сами данные.
 @Published - это чтобы эти обновленные данные выводились непостредственно на экране.
+
+## SwiftUI + UIKit
+
+* Which protocol do you use to bridge UIKit view controllers into SwiftUI?
+
+
+
+
+Create a structure that conforms to **UIViewControllerRepresentable** and implement the protocol requirements to include a UIViewController in your SwiftUI view hierarchy.
