@@ -33,7 +33,8 @@ var body: some View {
 
 * Which protocol do you use to bridge UIKit view controllers into SwiftUI?
 
-
-
-
 Create a structure that conforms to **UIViewControllerRepresentable** and implement the protocol requirements to include a UIViewController in your SwiftUI view hierarchy.
+
+* In which method do you create a delegate or data source for a UIViewControllerRepresentable type?
+
+Return an instance of the coordinator type from **makeCoordinator()**. SwiftUI manages its life cycle and provides it as part of the context parameter in other required methods.
