@@ -10,6 +10,8 @@
 
 5. [Glossary of Common Swift Terms](https://www.hackingwithswift.com/glossary)
 
+6. [SwiftUI by Example](https://www.hackingwithswift.com/quick-start/swiftui)
+
 ## NavigationLink
 
 Код: 
