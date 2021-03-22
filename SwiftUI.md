@@ -4,6 +4,10 @@
 
 2. [Introducing SwiftUI](https://developer.apple.com/tutorials/swiftui/)
 
+3. [100 Days of SwiftUI](https://www.hackingwithswift.com/100/swiftui)
+
+4. [100 Days of Swift](https://www.hackingwithswift.com/100)
+
 ## NavigationLink
 
 Код: 
