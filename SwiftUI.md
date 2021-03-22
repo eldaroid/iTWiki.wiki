@@ -8,6 +8,8 @@
 
 4. [100 Days of Swift - focuses UIKit, SpriteKit, and more](https://www.hackingwithswift.com/100)
 
+5. [Glossary of Common Swift Terms](https://www.hackingwithswift.com/glossary)
+
 ## NavigationLink
 
 Код: 
