@@ -27,6 +27,10 @@ protocol TableViewViewModelType {
 
 - это какие-либо всплывающие окна. Как например всплывающее окно при нажатии на edit в Landmarks
 
+When you present a view modally, the destination view covers the source view and replaces the current navigation stack.
+
+You present a view modally when you want to break out of your app’s normal flow.
+
 
 
 
