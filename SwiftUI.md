@@ -55,6 +55,4 @@ Create a structure that conforms to **UIViewControllerRepresentable** and implem
 
 Return an instance of the coordinator type from **makeCoordinator()**. SwiftUI manages its life cycle and provides it as part of the context parameter in other required methods.
 
----
-
 SwiftUI - отличный фреймворк, но иногда нам нужно повторно использовать классы UIKit, которые мы годами использовали в iOS SDK . К счастью, это очень просто сделать с помощью протокола UIViewRepresentable
