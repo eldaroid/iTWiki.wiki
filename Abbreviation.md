@@ -1,11 +1,11 @@
-# *Свойство* - numberOfRow: 
+## *Свойство* - numberOfRow: 
 ```
 protocol TableViewViewModelType {
     var numberOfRow: Int { get }
 }
 ```
 
-# *Метод* - numberOfRow:
+## *Метод* - numberOfRow:
 
 ```
 protocol TableViewViewModelType {
@@ -13,17 +13,17 @@ protocol TableViewViewModelType {
 }
 ```
 
-# *data buinding* 
+## *data buinding* 
 
 решает проблему обновления данных, которую решает SwiftUI. То есть data buinding - это имплементация 
 
-# *Экзмепляр класса*
+## *Экзмепляр класса*
 
-# (Non-modal view) Не Модальные окна
+## (Non-modal view) Не Модальные окна
 
 - это просто карта например в приложениие Landmarks
 
-# (Modal Popups) Модальные всплывающие окна
+## (Modal Popups) Модальные всплывающие окна
 
 - Модальным называется такое представление, при котором ничего нельзя выполнить, пока оно не будет удалено с экрана (всплывающие окна). Как например всплывающее окно при нажатии на edit в Landmarks
 
