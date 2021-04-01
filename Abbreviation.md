@@ -25,7 +25,7 @@ protocol TableViewViewModelType {
 
 # (Modal Popups) Модальные всплывающие окна
 
-- это какие-либо всплывающие окна. Как например всплывающее окно при нажатии на edit в Landmarks
+- Модальным называется такое представление, при котором ничего нельзя выполнить, пока оно не будет удалено с экрана (всплывающие окна). Как например всплывающее окно при нажатии на edit в Landmarks
 
 When you present a view modally, the destination view covers the source view and replaces the current navigation stack.
 
