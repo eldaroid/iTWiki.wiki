@@ -19,6 +19,12 @@ protocol TableViewViewModelType {
 
 ## *Экзмепляр класса*
 
+`class Dogs` 
+
+`var Mops: Dogs`
+
+Mops является экземпляром класса Dogs
+
 ## (Non-modal view) Не Модальные окна
 
 - это просто карта например в приложениие Landmarks
