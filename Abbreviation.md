@@ -31,9 +31,14 @@ When you present a view modally, the destination view covers the source view and
 
 You present a view modally when you want to break out of your app’s normal flow.
 
+## inout
 
+Параметры функции изменять нельзя, и, чтобы обойти это ограничение, добавим inout-параметр, который допускает изменение.
 
-
+```
+func changeText(st: inout String, new: String) {
+    st += new
+}
 
 
 
