@@ -33,12 +33,26 @@ You present a view modally when you want to break out of your app’s normal flo
 
 ## inout
 
-Параметры функции изменять нельзя, и, чтобы обойти это ограничение, добавим inout-параметр, который допускает изменение.
+Параметры функции изменять нельзя, и, чтобы обойти это ограничение, добавим inout-параметр, который допускает изменение. Это тот же указатель в си (*), для передачи переменной в качестве inout необходимо добавить &.
 
 ```
-func changeText(st: inout String, new: String) {
-    st += new
+var num1: Int = 1
+var char1 = "a"
+
+func changeNumber(num: Int) {
+    var num = num
+    num = 2
 }
+changeNumber(num: num1)
+print(num1) // 1
+
+func changeChar(char: inout String) {
+    char = "b"
+}
+changeChar(char: &char1)
+print(char1) // b
+```
+
 
 
 
