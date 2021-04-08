@@ -12,6 +12,8 @@
 
 6. [SwiftUI by Example](https://www.hackingwithswift.com/quick-start/swiftui)
 
+Animation TabBar: https://www.youtube.com/watch?v=SythDf1r4oE
+
 ## NavigationLink
 
 - [x] [NavigationView](https://www.hackingwithswift.com/articles/216/complete-guide-to-navigationview-in-swiftui)
