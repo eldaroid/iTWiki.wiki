@@ -1,9 +1,9 @@
-1. Удаление строки
+## 1. Удаление строки
 
 Settings -> Key binding (связка ключей) -> Delete Line (Delitions). Sets to Ctrl + K
 
 
-2. Debugging
+## 2. Debugging
 
 Стоит знать основы и понимать, что Apple / Xcode пытается сказать вам через logs.
 
