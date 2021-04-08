@@ -14,6 +14,8 @@
 
 ## NavigationLink
 
+NavigationView: - [x] https://www.hackingwithswift.com/articles/216/complete-guide-to-navigationview-in-swiftui
+
 Код: 
 
 ```
