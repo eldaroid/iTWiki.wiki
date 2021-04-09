@@ -50,6 +50,11 @@ var body: some View {
 @State - это чтобы при нажатии сохранялись сами данные.Cледует использовать с простыми типами структур, которые включают String и Int.  атрибут, который является эквивалентом типа класса. 
 The first one is straightforward: @State should be used when you have a value-type property that is owned by the current view. So, integers, strings, arrays of stuff, and more are all great candidates for @State.
 
+### @StateObject
+
+@StateObject because the “state” part means “this is owned by the current view.”
+
+Важно помнить, что @State и @StateObjectозначает «это представление владеет данными», в то время как другие оболочки свойств, такие как @ObservedObject и @EnvironmentObjectнет.
 
 ### @Published - это чтобы эти обновленные данные выводились непостредственно на экране.
 
