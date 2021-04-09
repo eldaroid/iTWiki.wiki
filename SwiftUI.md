@@ -65,6 +65,39 @@ Problems: When you push views onto navigation view and come back to the root vie
 
 ### @Published - это чтобы эти обновленные данные выводились непостредственно на экране.
 
+## Property observers
+
+Не работают, если их обернуть в Property wrappers(@), но есть решение `onChange()`.
+
+```
+struct ContentView: View {
+    @State private var rating = 0.0
+
+    var body: some View {
+        Slider(value: $rating)
+            .onChange(of: rating) { value in
+                print("Rating changed to \(value)")
+            }
+    }
+}
+```
+
+То же самое, что и этот код, но он не работает:
+
+```
+struct ContentView: View {
+    @State private var rating = 0.0 {
+        didSet {
+            print("Rating changed to \(rating)")
+        }
+    }
+
+    var body: some View {
+        Slider(value: $rating)
+    }
+}
+```
+
 ## SwiftUI + UIKit
 
 * Which protocol do you use to bridge UIKit view controllers into SwiftUI?
