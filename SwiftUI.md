@@ -44,7 +44,8 @@ var body: some View {
 Таким образом, при нажатии на Turtle Rock мы переходим на развернутое его описание
 ---
 ## @State 
-@State - это чтобы при нажатии сохранялись сами данные.Cледует использовать с простыми типами структур, которые включают String и Int.  атрибут, который является эквивалентом типа класса для 
+@State - это чтобы при нажатии сохранялись сами данные.Cледует использовать с простыми типами структур, которые включают String и Int.  атрибут, который является эквивалентом типа класса. 
+The first one is straightforward: @State should be used when you have a value-type property that is owned by the current view. So, integers, strings, arrays of stuff, and more are all great candidates for @State.
 
 
 @Published - это чтобы эти обновленные данные выводились непостредственно на экране.
