@@ -1,3 +1,19 @@
+## Property observers
+
+* willSet
+
+* didSet
+
+## Property wrappers
+
+* @State
+
+* @StateObject
+
+* @ObservedObject
+
+* @Publishers
+
 ## *Свойство* - numberOfRow: 
 ```
 protocol TableViewViewModelType {
