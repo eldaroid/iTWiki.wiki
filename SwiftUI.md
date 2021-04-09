@@ -54,7 +54,7 @@ The first one is straightforward: @State should be used when you have a value-ty
 
 @StateObject because the “state” part means “this is owned by the current view.”
 
-Важно помнить, что @State и @StateObjectозначает «это представление владеет данными», в то время как другие оболочки свойств, такие как @ObservedObject и @EnvironmentObjectнет.
+`Важно помнить, что @State и @StateObject означает «это представление владеет данными», в то время как другие оболочки свойств, такие как @ObservedObject и @EnvironmentObjectнет.`
 
 ### @ObservedObject
 
