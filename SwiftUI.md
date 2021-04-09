@@ -42,6 +42,7 @@ var body: some View {
 ![](https://github.com/eldaroid/pictures/blob/master/Swift/SwiftUI3.png)
 
 Таким образом, при нажатии на Turtle Rock мы переходим на развернутое его описание
+
 ---
 ## Property wrappers(@)
 
