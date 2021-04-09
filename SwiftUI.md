@@ -43,7 +43,8 @@ var body: some View {
 
 Таким образом, при нажатии на Turtle Rock мы переходим на развернутое его описание
 ---
-## @modifiers
+
+## Property wrappers(@)
 
 ### @State 
 
