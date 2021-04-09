@@ -60,6 +60,8 @@ The first one is straightforward: @State should be used when you have a value-ty
 
 @ObservedObject - ваше представление не владеет объектом (когда владеет - это @StateObject, а observed просто хранит)(он может быть уничтожен в любое время). Кто-то другой должен создать и передать его вам, и они сохранят его живым для вас. Хитроумно, что это будет терпеть неудачу только иногда , поэтому вы можете подумать, что ваш код в порядке, только для того, чтобы позже он отказал в какой-то случайный момент.
 
+Problems: When you push views onto navigation view and come back to the root view, you observed object's gone because swiftUI has destroyed your view and did not keep the model alive.
+
 ### @Published - это чтобы эти обновленные данные выводились непостредственно на экране.
 
 ## SwiftUI + UIKit
