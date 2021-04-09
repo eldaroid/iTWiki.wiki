@@ -58,6 +58,10 @@ The first one is straightforward: @State should be used when you have a value-ty
 
 ### @Published - это чтобы эти обновленные данные выводились непостредственно на экране.
 
+### @ObservedObject
+
+@ObservedObject - ваше представление не владеет объектом (он может быть уничтожен в любое время). Кто-то другой должен создать и передать его вам, и они сохранят его живым для вас. Хитроумно, что это будет терпеть неудачу только иногда , поэтому вы можете подумать, что ваш код в порядке, только для того, чтобы позже он отказал в какой-то случайный момент.
+
 ## SwiftUI + UIKit
 
 * Which protocol do you use to bridge UIKit view controllers into SwiftUI?
