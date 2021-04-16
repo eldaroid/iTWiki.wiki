@@ -12,7 +12,9 @@
 
 6. [SwiftUI by Example](https://www.hackingwithswift.com/quick-start/swiftui)
 
-Animation TabBar: https://www.youtube.com/watch?v=SythDf1r4oE
+[Animation TabBar](https://www.youtube.com/watch?v=SythDf1r4oE)
+
+[Debug in Xcode](https://cocoacasts.com/debugging-applications-with-xcode-where-to-start)
 
 ## NavigationLink
 
