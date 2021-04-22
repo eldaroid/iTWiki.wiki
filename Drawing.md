@@ -1,7 +1,8 @@
 [familize](https://medium.com/@vladislavzhukov/swift-core-graphics-%D0%B2%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5-%D1%87%D0%B0%D1%81%D1%82%D1%8C-1-b308afb5c4ec)
 
-x = Horizontal
-y = Vertical
+x = Horizontal = width
+
+y = Vertical = height
 
 1. Now notice this rect, see the draw rect. What is that draw rect argument, both up on draw and down in set needs display? That is purely an optimization rectangle.That if, you had another view on top of view and it went away and it expose a little rectangle of view, the system would call your draw with just that rectangle. But you are allowed to redraw your whole view if you want. But if you can be efficient about only drawing the rectangle that was exposed, you can be efficient. So it is purely an optimization. You can ignore it if you want just draw your whole view. So if you have a simple view that is easy to draw, then you can just ignore that rect. How do i implement this draw rect?
  I overwrite it, now i want to draw. We are gonna do it using core graphics (this underlie drawing level layer).  There is also an object-orientated way to draw with a class called UIBezierPath. It's just putting a little bit of an object oriented way you can build an object that contains some drawings. Which is nice if you wanna repeatedly draw that object. 
