@@ -2,8 +2,11 @@
 
 Settings -> Key binding (связка ключей) -> Delete Line (Delitions). Sets to Ctrl + K
 
+## 2. Непонятные ошибки при компиляции
 
-## 2. Debugging
+Исправить ситуацию позволяет `Clean Build Folder` ⇧⌘K и ручное удаление производных данных `rm -rf ~/Library/Developer/Xcode/DerivedData` (в папку DerivedData записываются symbolicate crash logs - расшифровки крэш-логов)
+
+## 3. Debugging
 
 Стоит знать основы и понимать, что Apple / Xcode пытается сказать вам через logs.
 
