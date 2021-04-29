@@ -4,7 +4,7 @@ Settings -> Key binding (связка ключей) -> Delete Line (Delitions). 
 
 ## 2. Непонятные ошибки при компиляции
 
-Исправить ситуацию позволяет `Clean Build Folder` ⇧⌘K и ручное удаление производных данных `rm -rf ~/Library/Developer/Xcode/DerivedData` (в папку DerivedData записываются symbolicate crash logs - расшифровки крэш-логов)
+Исправить ситуацию позволяет `Clean Build Folder` ⇧⌘K и ручное удаление производных данных `rm -rf ~/Library/Developer/Xcode/DerivedData` (в папке DerivedData записываются symbolicate crash logs - расшифровки крэш-логов).
 
 ## 3. Debugging
 
