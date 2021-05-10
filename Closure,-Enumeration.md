@@ -65,3 +65,5 @@ let closure = {
 thing = "airplanes"
 
 closure() // Prints: "I love airplanes"
+
+## Enumeration
