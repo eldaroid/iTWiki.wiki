@@ -1,4 +1,4 @@
-1. Вместо использования `Spacer().frame(height: 15)` лучше использовать VStack с Spacing или [.padding(EdgeInsets(top: 10, leading: 5, bottom: 10, trailing: 5))](https://developer.apple.com/documentation/uikit/nscollectionlayoutanchor) и задавать любые значения. `.padding(.bottom, 100)` - отступ снизу в 100 пикселей.
+1. Вместо использования `Spacer().frame(height: 15)` лучше использовать VStack с Spacing или [.padding(EdgeInsets(top: 10, leading: 5, bottom: 10, trailing: 5))](https://developer.apple.com/documentation/uikit/nscollectionlayoutanchor) и задавать любые значения. `.padding(.bottom, 100)` - отступ снизу в 100 пикселей. Или `.padding([.leading, .vertical], 20)`
 
 2. Также, вместо использования `.offset(x: 20)` лучше использовать `padding(.horizontal, 20)`. Потому что offset сдвигает layer (представление, а не frame) и ты можешь кликать на button, но никакого действия не будет происходить, потому что сам frame находится не там, где само представление.
 
