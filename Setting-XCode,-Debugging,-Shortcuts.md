@@ -2,6 +2,10 @@
 
 Settings -> Key binding (связка ключей) -> Delete Line (Delitions). Sets to Ctrl + K
 
+## 2. Настройка навигации 
+
+<img src="https://github.com/eldaroid/pictures/blob/master/other/navigation_Xcode.png" alt="alt text" width="250" height="250">
+
 ## 2. Непонятные ошибки при компиляции
 
 Исправить ситуацию позволяет `Clean Build Folder` ⇧⌘K и ручное удаление производных данных `rm -rf ~/Library/Developer/Xcode/DerivedData` (в папке DerivedData записываются symbolicate crash logs - расшифровки крэш-логов).
