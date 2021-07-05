@@ -48,7 +48,7 @@ var body: some View {
 ---
 ## Property wrappers(@)
 
-### @State 
+### @State все то, что изменяется
 
 @State - это чтобы при нажатии сохранялись сами данные.Cледует использовать с простыми типами структур, которые включают String и Int.  атрибут, который является эквивалентом типа класса. 
 The first one is straightforward: @State should be used when you have a value-type property that is owned by the current view. So, integers, strings, arrays of stuff, and more are all great candidates for @State.
