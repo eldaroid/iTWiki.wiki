@@ -6,7 +6,7 @@
 
 ## Property wrappers
 
-* @State
+* @State - все то, что изменяется
 
 * @StateObject
 
