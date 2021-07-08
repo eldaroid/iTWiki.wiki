@@ -41,7 +41,7 @@ var body: some View {
 
 в destination передаем то, куда мы хотим переключиться при нажатии:
 
-<img src="https://github.com/eldaroid/pictures/blob/master/Swift/SwiftUI3.png" alt="alt text" width="200" height="500">
+<img src="https://github.com/eldaroid/pictures/blob/master/Swift/SwiftUI3.png" alt="alt text" width="300" height="500">
 
 Таким образом, при нажатии на Turtle Rock мы переходим на развернутое его описание
 
