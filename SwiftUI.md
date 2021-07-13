@@ -2,7 +2,7 @@
 
 :negative_squared_cross_mark:
 
-:green_check_mark:
+:heavy_check_mark:
 
 https://github.com/vp6111998/IOS-Development-Resources/wiki
 
