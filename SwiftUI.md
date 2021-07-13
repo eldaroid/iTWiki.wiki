@@ -1,6 +1,8 @@
 Изучение SwiftUI:
 
+:negative_squared_cross_mark:
 
+:white_check_mark:
 
 https://github.com/vp6111998/IOS-Development-Resources/wiki
 
