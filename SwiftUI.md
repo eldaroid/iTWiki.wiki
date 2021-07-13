@@ -1,5 +1,7 @@
 Изучение SwiftUI:
 
+https://github.com/vp6111998/IOS-Development-Resources/wiki
+
 1. [Develop Apps with SwiftUI](https://developer.apple.com/tutorials/app-dev-training)
 
 2. - [x] [Introducing SwiftUI](https://developer.apple.com/tutorials/swiftui/) 
