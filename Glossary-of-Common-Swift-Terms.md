@@ -1,3 +1,5 @@
+[Glossary of Common Swift Terms](https://www.hackingwithswift.com/glossary)
+
 ## Property observers
 
 * willSet
