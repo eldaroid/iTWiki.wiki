@@ -6,7 +6,7 @@ https://github.com/vp6111998/IOS-Development-Resources/wiki
 
 1. [Develop Apps with SwiftUI](https://developer.apple.com/tutorials/app-dev-training)
 
-2. :heavy_check_mark: [Introducing SwiftUI](https://developer.apple.com/tutorials/swiftui/) 
+2. - [ ] [Introducing SwiftUI](https://developer.apple.com/tutorials/swiftui/) 
 
 3. [100 Days of SwiftUI -  focuses on SwiftUI](https://www.hackingwithswift.com/100/swiftui)
 
