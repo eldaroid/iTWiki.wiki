@@ -1,6 +1,6 @@
 [Glossary of Common Swift Terms](https://www.hackingwithswift.com/glossary)
 
-"hello, \(name)" - \() это интерполяция (возможность помещать переменные внутри ваших строк)
+"hello, \(name)" - \() это интерполяция (возможность помещать переменные внутри ваших строк) - текст может динамически изменяться
 
 ## Property observers
 
