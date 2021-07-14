@@ -27,9 +27,13 @@ let toggle = true
 
 let name: String = "Tanya" - явно указать тип ваших данных
 
+var score: Double = 1000; print = 1000.0
+
 ## Type inference
 
 let name = "Tanya" - полагаться на вывод типа Swift
+
+var score = 1000; print = 1000
 
 ## Property observers
 
