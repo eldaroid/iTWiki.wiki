@@ -1,5 +1,7 @@
 [Glossary of Common Swift Terms](https://www.hackingwithswift.com/glossary)
 
+"hello, \(name)" - \() это интерполяция (возможность помещать переменные внутри ваших строк)
+
 ## Property observers
 
 * willSet
