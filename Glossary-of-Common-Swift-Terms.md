@@ -22,6 +22,11 @@ let toggle = true
 
 Вывод: 1) Interpolation: this is true
        2) Interpolation: this is true
+
+## Аннотация типов
+
+let name: String = "Tanya"
+
 ## Property observers
 
 * willSet
