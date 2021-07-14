@@ -27,6 +27,10 @@ let toggle = true
 
 let name: String = "Tanya"
 
+## Type inference
+
+let name = "Tanya"
+
 ## Property observers
 
 * willSet
