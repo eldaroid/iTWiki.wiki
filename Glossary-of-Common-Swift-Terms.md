@@ -25,11 +25,11 @@ let toggle = true
 
 ## Аннотация типов
 
-let name: String = "Tanya"
+let name: String = "Tanya" - явно указать тип ваших данных
 
 ## Type inference
 
-let name = "Tanya"
+let name = "Tanya" - полагаться на вывод типа Swift
 
 ## Property observers
 
