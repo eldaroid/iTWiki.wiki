@@ -1,7 +1,27 @@
 [Glossary of Common Swift Terms](https://www.hackingwithswift.com/glossary)
 
+## Интерполяция
+
 "hello, \(name)" - \() это интерполяция (возможность помещать переменные внутри ваших строк) - текст может динамически изменяться
 
+```
+extension String.StringInterpolation {
+    mutating func appandInterpolation(if condition: @autoclosure () -> Bool, _ literal: StringLiteralType {
+        guard condition() else { return }
+        appendLiteral(literal)
+        }
+}
+
+let toggle = true
+1) print("Intepolation: \(if: toggle, "this is true")")
+```
+
+то же самое, что и 
+ 
+2) print("Intepolation: \(toggle ? "this is true" : "")")
+
+Вывод: 1) Interpolation: this is true
+       2) Interpolation: this is true
 ## Property observers
 
 * willSet
