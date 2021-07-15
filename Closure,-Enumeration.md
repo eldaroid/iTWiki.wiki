@@ -67,6 +67,8 @@ closure() // Prints: "I love airplanes"
 
 ## Enumeration
 
+1. :heavy_check_mark: [Enum explained in-depth with examples in Swift](https://www.avanderlee.com/swift/enumerations/)
+
 Если мы устанавливаем raw value type как Int, то Swift автоматически пронумерует case spades = 0, case hearts = 1, case diamonds = 2, case clubs = 3
 
     enum Suit: Int {
