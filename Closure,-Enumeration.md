@@ -92,4 +92,12 @@ closure() // Prints: "I love airplanes"
 
 С помощью `CaseIterable` протокола легко выполнить итерации по перечислению или получить общее количество наблюдений. Swift предоставляет коллекцию всех случаев как свойство `.allCases` типа перечисления, что дает возможность использовать функциональные методы: `forEach`, `filter`, и `map`.
 
+```
+enum SocialPlatform: String, CaseIterable {
+    case twitter
+    case facebook
+    case instagram
+}
 
+print(SocialPlatform.allCases) // twitter, facebook, instagram
+```
