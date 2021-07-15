@@ -69,6 +69,8 @@ closure() // Prints: "I love airplanes"
 
 1. :heavy_check_mark: [Enum explained in-depth with examples in Swift](https://www.avanderlee.com/swift/enumerations/)
 
+### Raw value
+
 Если мы устанавливаем raw value type как Int, то Swift автоматически пронумерует case spades = 0, case hearts = 1, case diamonds = 2, case clubs = 3
 
     enum Suit: Int {
@@ -85,3 +87,9 @@ closure() // Prints: "I love airplanes"
         case diamonds
         case clubs
     }
+
+### CaseIterable
+
+С помощью `CaseIterable` протокола легко выполнить итерации по перечислению или получить общее количество наблюдений. Swift предоставляет коллекцию всех случаев как свойство `.allCases` типа перечисления, что дает возможность использовать функциональные методы: `forEach`, `filter`, и `map`.
+
+
