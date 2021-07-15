@@ -101,3 +101,28 @@ enum SocialPlatform: String, CaseIterable {
 
 print(SocialPlatform.allCases) // twitter, facebook, instagram
 ```
+
+### fallthrough
+
+Ключевое слово fallthrough заставляет выполнение программы продолжаться от одного случая в операторе switch к следующему случаю. Пример:
+
+```
+enum ImageType {
+    case jpeg
+    case png
+    case gif
+}
+
+let imageTypeToDescribe = ImageType.gif
+var description = "The image type \(imageTypeToDescribe) is"
+
+switch imageTypeToDescribe {
+case .gif:
+    description += " animatable, and also"
+    fallthrough
+default:
+    description += " an image."
+}
+
+print(description) // The image type gif is animatable, and also an image.
+```
