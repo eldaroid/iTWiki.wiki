@@ -151,6 +151,20 @@ func checkPassword(_ password: String) throws -> Bool {
 
     return true
 }
+
+do {
+    try checkPassword("password")
+    print("That password is good!")
+} catch {
+    print("You can't use that password.") // You can't use that password.
+}
 ```
 
 > обязательно должен быть `Error` протокол у enum; + обратить внимание где пишется throws, а где throw
+
+
+
+
+
+
+
