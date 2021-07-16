@@ -48,9 +48,14 @@ let name = "Tanya" - полагаться на вывод типа Swift
 
 var score = 1000; print = 1000
 
-## **[Variadic function](https://www.hackingwithswift.com/sixty/5/7/variadic-functions)**
+## **Variadic function**
 
-Вы можете сделать любой параметр вариативным, написав `...` после его типа. Итак, `Int` параметр - это одно целое число, тогда как `Int...` это ноль или более целых чисел - потенциально сотни.
+1. :heavy_check_mark: [Variadic functions](https://www.hackingwithswift.com/sixty/5/7/variadic-functions)
+2. :heavy_check_mark: [When to use variadic functions](https://www.hackingwithswift.com/quick-start/understanding-swift/when-to-use-variadic-functions)
+
+Вариативные функции Swift позволяют нам принимать любое количество параметров одного типа, разделенных запятыми, для этого достаточно написать `...` после его типа. Внутри функции они передаются нам в виде массива, который мы можем индексировать, перебирать и т. Д.
+
+Итак, `Int` параметр - это одно целое число, тогда как `Int...` это ноль или более целых чисел - потенциально сотни.
 
 Внутри функции Swift преобразует значения, которые были переданы в массив целых чисел, так что вы можете перебирать их по мере необходимости.
 
