@@ -134,7 +134,7 @@ print(description) // The image type gif is animatable, and also an image.
 
 Пример, [взятый отсюда](https://www.hackingwithswift.com/sixty/5/8/writing-throwing-functions): 
 
-```
+```swift
 enum PasswordError: Error {
     case obvious
 }
