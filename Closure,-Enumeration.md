@@ -126,3 +126,22 @@ default:
 
 print(description) // The image type gif is animatable, and also an image.
 ```
+
+### throw/throws
+
+[Working with throwing functions in Swift](https://www.donnywals.com/working-with-throwing-functions-in-swift/)
+
+Пример: 
+```
+enum PasswordError: Error {
+    case obvious
+}
+
+func checkPassword(_ password: String) throws -> Bool {
+    if password == "password" {
+        throw PasswordError.obvious
+    }
+
+    return true
+}
+```
