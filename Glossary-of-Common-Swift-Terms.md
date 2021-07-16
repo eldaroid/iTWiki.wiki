@@ -13,8 +13,9 @@ extension String.StringInterpolation {
 }
 
 let toggle = true
-1) print("Intepolation: \(if: toggle, "this is true")")
 ```
+
+1) print("Intepolation: \(if: toggle, "this is true")")
 
 то же самое, что и 
  
