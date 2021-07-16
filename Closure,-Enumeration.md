@@ -1,7 +1,7 @@
 C открытиями нужно быть осторожным, они создают retain cycle:
 
 ### 1.
-```
+```swift
 class TeamMember {
   var closure: (() -> ())?
   func method(closure: () -> ()?) {
@@ -92,7 +92,7 @@ closure() // Prints: "I love airplanes"
 
 С помощью `CaseIterable` протокола легко выполнить итерации по перечислению или получить общее количество наблюдений. Swift предоставляет коллекцию всех случаев как свойство `.allCases` типа перечисления, что дает возможность использовать функциональные методы: `forEach`, `filter`, и `map`.
 
-```
+```swift
 enum SocialPlatform: String, CaseIterable {
     case twitter
     case facebook
@@ -106,7 +106,7 @@ print(SocialPlatform.allCases) // twitter, facebook, instagram
 
 Ключевое слово fallthrough заставляет выполнение программы продолжаться от одного случая в операторе switch к следующему случаю. Пример:
 
-```
+```swift
 enum ImageType {
     case jpeg
     case png
