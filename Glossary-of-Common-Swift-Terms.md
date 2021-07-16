@@ -60,6 +60,8 @@ func square(numbers: Int...) {
 square(numbers: 1, 2, 3, 4, 5) // 1 squared is 1 \n 2 squared is 4 \n 3 squared is 9 \n 4 squared is 16 \n 5 squared is 25
 ```
 
+`print("Haters", "gonna", "hate")` - print() also variadic function
+
 ## Property observers
 
 * willSet
