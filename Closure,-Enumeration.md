@@ -153,4 +153,4 @@ func checkPassword(_ password: String) throws -> Bool {
 }
 ```
 
-> обязательно должен быть `Error` протокол у enum
+> обязательно должен быть `Error` протокол у enum; + обратить внимание где пишется throws, а где throw
