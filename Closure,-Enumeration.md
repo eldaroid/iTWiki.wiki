@@ -7,7 +7,7 @@
 >}
 >buyMagazine(name: "Wired")
 >```
->
+>Правильно: `buyMagazine("Wired")`
 
 C открытиями нужно быть осторожным, они создают retain cycle:
 
