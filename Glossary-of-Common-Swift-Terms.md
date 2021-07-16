@@ -157,7 +157,7 @@ changeChar(char: &char1)
 print(char1) // b
 ```
 
-
+> нельзя передавать константы (let) как inout параметр (&my_let)
 
 
 
