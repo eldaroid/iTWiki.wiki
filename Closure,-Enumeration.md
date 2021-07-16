@@ -1,3 +1,12 @@
+> при вызове closure мы не пишем название параметра: 
+> ``` 
+> var buyMagazine = { (name: String) -> Int in
+>	let amount = 10
+>	print("\(name) costs \(amount)")
+>	return amount
+>}
+>buyMagazine(name: "Wired")
+>```
 >
 
 C открытиями нужно быть осторожным, они создают retain cycle:
