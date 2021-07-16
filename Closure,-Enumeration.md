@@ -1,5 +1,5 @@
 > при вызове closure мы не пишем название параметра: 
-> ``` 
+> ```swift
 > var buyMagazine = { (name: String) -> Int in
 >	let amount = 10
 >	print("\(name) costs \(amount)")
