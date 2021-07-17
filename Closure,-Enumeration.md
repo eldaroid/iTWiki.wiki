@@ -118,6 +118,26 @@ result("London")
 
 ### Capturing values
 
+1. :heavy_check_mark: [Capturing values](https://www.hackingwithswift.com/sixty/6/11/capturing-values)
+2. :heavy_check_mark: [Why do Swift’s closures capture values?](https://www.hackingwithswift.com/quick-start/understanding-swift/why-do-swifts-closures-capture-values)
+3. :heavy_check_mark: [Text: Capturing values](https://www.hackingwithswift.com/review/sixty/capturing-values)
+
+```swift
+func travel() -> (String) -> Void {
+    var counter = 1
+
+    return {
+        print("\(counter). I'm going to \($0)")
+        counter += 1
+    }
+}
+
+let result = travel()
+result("London")     // 1. I'm going to London
+result("London")     // 2. I'm going to London
+result("London")     // 3. I'm going to London
+```
+
 ### 4.
 
 C замыканиями нужно быть осторожным, они создают retain cycle:
