@@ -1,6 +1,6 @@
 ## Closure
 
-### 1 Вызов Замыкания
+### 1. Вызов Замыкания
 > при вызове closure мы не пишем название параметра: 
 > ```swift
 > var buyMagazine = { (name: String) -> Int in
@@ -12,9 +12,8 @@
 >```
 >Правильно: `buyMagazine("Wired")`
 
-C открытиями нужно быть осторожным, они создают retain cycle:
 
-### Trailing closure (последующее замыкание)
+### 2. Trailing closure (последующее замыкание)
 
 1. :heavy_check_mark: [Trailing closure syntax](https://www.hackingwithswift.com/sixty/6/5/trailing-closure-syntax)
 2. :heavy_check_mark: [Why does Swift have trailing closure syntax?](https://www.hackingwithswift.com/quick-start/understanding-swift/why-does-swift-have-trailing-closure-syntax)
@@ -57,7 +56,39 @@ animate(duration: 3) {
 }
 ```
 
-### 1.
+
+### 3. Trailing замыкание с параметром 
+
+Можно явно указывать принимаемые параметры 
+
+```swift
+func scoreToGrade(score: Int, gradeMapping: (Int) -> String) {
+    print("That's a \(gradeMapping(score)).")
+}
+scoreToGrade(score: 89) { (grade: Int) in
+    if grade < 85 {
+        return "Fail"
+    } else {
+        return "Succes"
+    }
+}
+```
+
+```swift
+func scoreToGrade(score: Int, gradeMapping: (Int) -> String) {
+    print("That's a \(gradeMapping(score)).")
+}
+scoreToGrade(score: 89) { grade in
+    if grade < 85 {
+        return "Fail"
+    } else {
+        return "Succes"
+    }
+}
+```
+
+
+### 4.
 ```swift
 class TeamMember {
   var closure: (() -> ())?
@@ -89,13 +120,13 @@ member!.method(closure: {
 member = nil
 ```
 
-### 2. 
+### 5. 
 Закрытия - это обычные типы, поэтому их можно помещать в массивы, словари и т.д.
 Когда это происходит, они хранятся в куче (т.е. являются справочными типами).
 Они захватывают окружающие их переменные, если у меня есть замыкание, то это просто функция, встроенная прямо в мой код.
 Это может создать цикл памяти, потому что можно перехватить класс, в котором находится массив операций. Если вы это сделаете, то это замыкание перехватит этот класс в кучу. И этот класс через свой массив перехватил замыкание в куче. Они указывают друг на друга через массив. That closure is keeping the class, the class is keeping the closure.
 
-### 3. Что выведет этот код и почему?
+### 6. Что выведет этот код и почему?
 
 var thing = "cars"
 
