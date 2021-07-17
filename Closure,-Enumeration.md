@@ -61,18 +61,16 @@ animate(duration: 3) {
 
 ### 3. Trailing замыкание с параметром 
 
-Можно явно указывать принимаемые параметры: `(grade: Int) in`
+1. :heavy_check_mark: [Shorthand parameter names](https://www.hackingwithswift.com/sixty/6/8/shorthand-parameter-names)
+
+Можно явно указывать принимаемые параметры: `(grade: Int) -> Stirng in return`
 
 ```swift
 func scoreToGrade(score: Int, gradeMapping: (Int) -> String) {
     print("That's a \(gradeMapping(score)).")
 }
-scoreToGrade(score: 89) { (grade: Int) in
-    if grade < 85 {
-        return "Fail"
-    } else {
-        return "Succes"
-    }
+scoreToGrade(score: 89) { (grade: Int) -> String in
+    return "You scored \(grade) points"
 }
 ```
 
@@ -80,14 +78,10 @@ scoreToGrade(score: 89) { (grade: Int) in
 
 ```swift
 func scoreToGrade(score: Int, gradeMapping: (Int) -> String) {
-    print("That's a \(gradeMapping(score)).")
+    print("Wow! \(gradeMapping(score)).")
 }
 scoreToGrade(score: 89) { grade in
-    if grade < 85 {
-        return "Fail"
-    } else {
-        return "Succes"
-    }
+   "You scored \(grade) points"
 }
 ```
 
