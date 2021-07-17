@@ -17,6 +17,7 @@ C открытиями нужно быть осторожным, они созд
 ### Trailing closure (последующее замыкание)
 
 1. :heavy_check_mark: [Trailing closure syntax](https://www.hackingwithswift.com/sixty/6/5/trailing-closure-syntax)
+2. :heavy_check_mark: [Why does Swift have trailing closure syntax?](https://www.hackingwithswift.com/quick-start/understanding-swift/why-does-swift-have-trailing-closure-syntax)
 
 Если последним параметром функции является замыкание, Swift позволяет использовать специальный синтаксис, называемый синтаксисом trailing closure. Вместо того, чтобы передавать ваше замыкание в качестве параметра, вы передаете его непосредственно после функции в фигурных скобках.
 
