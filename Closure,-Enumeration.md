@@ -85,6 +85,16 @@ scoreToGrade(score: 89) { grade in
 }
 ```
 
+Более того, Swift имеет более сокращенный синтаксис. Вместо того, чтобы писать, grade in мы можем позволить Swift автоматически указывать имена для параметров закрытия. Они вызываются со знаком доллара, а затем с числа, отсчитываемого от 0.
+
+```swift
+func scoreToGrade(score: Int, gradeMapping: (Int) -> String) {
+    print("Wow! \(gradeMapping(score)).")
+}
+scoreToGrade(score: 89) {
+   "You scored \($0) points"
+}
+```
 
 ### 4.
 
