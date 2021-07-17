@@ -1,5 +1,7 @@
 ## Closure
 
+1. :heavy_check_mark: [Синтаксис замыкания](http://goshdarnclosuresyntax.com/)
+
 ### 1. Вызов Замыкания
 > при вызове closure мы не пишем название параметра: 
 > ```swift
@@ -113,6 +115,8 @@ func travel() -> (String) -> Void {
 let result = travel()
 result("London")
 ```
+
+### Capturing values
 
 ### 4.
 
