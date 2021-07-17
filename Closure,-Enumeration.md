@@ -61,7 +61,7 @@ animate(duration: 3) {
 
 ### 3. Trailing замыкание с параметром 
 
-Можно явно указывать принимаемые параметры 
+Можно явно указывать принимаемые параметры: `(grade: Int) in`
 
 ```swift
 func scoreToGrade(score: Int, gradeMapping: (Int) -> String) {
@@ -75,6 +75,8 @@ scoreToGrade(score: 89) { (grade: Int) in
     }
 }
 ```
+
+Можно просто указать название принимаемого параметра: `grade in`
 
 ```swift
 func scoreToGrade(score: Int, gradeMapping: (Int) -> String) {
