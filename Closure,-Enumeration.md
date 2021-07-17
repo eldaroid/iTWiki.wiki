@@ -1,5 +1,6 @@
 ## Closure
 
+### 1 Вызов Замыкания
 > при вызове closure мы не пишем название параметра: 
 > ```swift
 > var buyMagazine = { (name: String) -> Int in
@@ -13,7 +14,19 @@
 
 C открытиями нужно быть осторожным, они создают retain cycle:
 
+### Trailing closure (последующее замыкание)
 
+```swift
+func travel(action: () -> Void) {
+    print("I'm getting ready to go.")
+    action()
+    print("I arrived!")
+}
+
+travel() {
+    print("I'm driving in my car")
+}
+```
 
 ### 1.
 ```swift
