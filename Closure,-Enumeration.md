@@ -9,8 +9,10 @@
 >	return amount
 >}
 >buyMagazine(name: "Wired") // Extraneous argument label 'name:' in call
+>Правильно: 
+>buyMagazine("Wired")       // Wired costs 10
+>
 >```
->Правильно: `buyMagazine("Wired")`
 
 
 ### 2. Trailing closure (последующее замыкание)
