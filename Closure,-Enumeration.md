@@ -62,6 +62,7 @@ animate(duration: 3) {
 ### 3. Trailing замыкание с параметром 
 
 1. :heavy_check_mark: [Shorthand parameter names](https://www.hackingwithswift.com/sixty/6/8/shorthand-parameter-names)
+2. :heavy_check_mark: [When should you use shorthand parameter names?](https://www.hackingwithswift.com/quick-start/understanding-swift/when-should-you-use-shorthand-parameter-names)
 
 Можно явно указывать принимаемые параметры: `(grade: Int) -> Stirng in return`
 
