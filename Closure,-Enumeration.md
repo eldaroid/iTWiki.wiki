@@ -97,6 +97,19 @@ scoreToGrade(score: 89) {
 }
 ```
 
+### 4. Функция, возвращающая замыкание
+
+```swift
+func travel() -> (String) -> Void {
+    return {
+        print("I'm going to \($0)")
+    }
+}
+
+let result = travel()
+result("London")
+```
+
 ### 4.
 
 C замыканиями нужно быть осторожным, они создают retain cycle:
