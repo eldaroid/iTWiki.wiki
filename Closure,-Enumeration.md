@@ -1,3 +1,5 @@
+## Closure
+
 > при вызове closure мы не пишем название параметра: 
 > ```swift
 > var buyMagazine = { (name: String) -> Int in
@@ -5,11 +7,13 @@
 >	print("\(name) costs \(amount)")
 >	return amount
 >}
->buyMagazine(name: "Wired")
+>!= buyMagazine(name: "Wired")
 >```
 >Правильно: `buyMagazine("Wired")`
 
 C открытиями нужно быть осторожным, они создают retain cycle:
+
+
 
 ### 1.
 ```swift
