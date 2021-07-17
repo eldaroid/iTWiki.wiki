@@ -40,6 +40,22 @@ travel {
 }
 ```
 
+Без trailing closure:
+
+```swift
+animate(duration: 3, animations: {
+    print("Fade out the image")
+})
+```
+
+С trailing closure:
+
+```swift
+animate(duration: 3) {
+    print("Fade out the image")
+}
+```
+
 ### 1.
 ```swift
 class TeamMember {
