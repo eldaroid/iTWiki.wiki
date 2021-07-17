@@ -62,7 +62,6 @@ animate(duration: 3) {
 }
 ```
 
-
 ### 3. Trailing замыкание с параметром 
 
 1. :heavy_check_mark: [Shorthand parameter names](https://www.hackingwithswift.com/sixty/6/8/shorthand-parameter-names)
@@ -105,6 +104,7 @@ scoreToGrade(score: 89) {
 
 1. :heavy_check_mark: [Returning closures from functions](https://www.hackingwithswift.com/sixty/6/10/returning-closures-from-functions)
 2. :heavy_check_mark: [Optional: Returning closures from functions](https://www.hackingwithswift.com/quick-start/understanding-swift/returning-closures-from-functions)
+3. :heavy_check_mark: [Closures Capture Semantics: Catch them all!](https://alisoftware.github.io/swift/closures/2016/07/25/closure-capture-1/)
 3. :heavy_check_mark: [Test (4, 5, 11): Returning closures from functions](https://www.hackingwithswift.com/review/sixty/returning-closures-from-functions)
 
 ```swift
