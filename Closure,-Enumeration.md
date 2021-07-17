@@ -89,6 +89,9 @@ scoreToGrade(score: 89) { grade in
 
 
 ### 4.
+
+C замыканиями нужно быть осторожным, они создают retain cycle:
+
 ```swift
 class TeamMember {
   var closure: (() -> ())?
