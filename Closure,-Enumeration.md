@@ -8,7 +8,7 @@
 >	print("\(name) costs \(amount)")
 >	return amount
 >}
->!= buyMagazine(name: "Wired")
+>buyMagazine(name: "Wired") // Extraneous argument label 'name:' in call
 >```
 >Правильно: `buyMagazine("Wired")`
 
