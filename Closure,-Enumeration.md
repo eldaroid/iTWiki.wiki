@@ -1,8 +1,8 @@
 ## Closure
 
 1. :heavy_check_mark: [Синтаксис замыкания](http://goshdarnclosuresyntax.com/)
-2. :heavy_check_mark: [100 Days of SwiftUI. Day 6](https://www.hackingwithswift.com/100/swiftui/6)
-3. :heavy_check_mark: [100 Days of SwiftUI. Day 7](https://www.hackingwithswift.com/100/swiftui/7)
+2. :heavy_check_mark: [100 Days of SwiftUI. Day 6: closures part one](https://www.hackingwithswift.com/100/swiftui/6)
+3. :heavy_check_mark: [100 Days of SwiftUI. Day 7: closures part two](https://www.hackingwithswift.com/100/swiftui/7)
 
 ### 1. Вызов Замыкания
 > при вызове closure мы не пишем название параметра: 
