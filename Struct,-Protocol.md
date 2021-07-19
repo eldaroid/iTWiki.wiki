@@ -31,9 +31,9 @@ struct User {
     }
 }
 
-:heavy_check_mark:
-var user = User(username: "twostraws")
-
+// Не работает!!!
+// var user = User(username: "twostraws")
+// Работает:
 var user = User()
 user.username = "twostraws"
 ```
