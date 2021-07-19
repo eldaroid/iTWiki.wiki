@@ -20,7 +20,7 @@ struct User {
 var user = User(username: "twostraws")
 ```
 
-С init() нам не обязательно указывать имя.
+С init() нам не обязательно указывать имя, это называется custom initializer:
 
 ```swift
 struct User {
@@ -28,6 +28,7 @@ struct User {
 
     init() {
         username = "Anonymous"
+        print("Creating an anonymous employee…")
     }
 }
 
@@ -38,8 +39,16 @@ var user = User()
 user.username = "twostraws"
 ```
 
-Также можно использовать 
+Также можно использовать memberwise initializers:
 
+```swift
+struct User {
+    var name: String = "Anonymous"
+    var yearsActive = 0
+}
+
+var user = User(name: "Alan", yearsActive: 32)
+```
 ## Иерархия структуры
 
 Если нам необходимо использовать структуру в другой области видимости и по иерархии выше, то нам необходимо использовать `import Assessment` там, где мы будем использовать эту структуру. 
