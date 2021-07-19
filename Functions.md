@@ -31,7 +31,7 @@ print(char1) // b
 
 ---
 
-### Mutating func
+## Mutating func
 
 1. :heavy_check_mark: [Mutating methods](https://www.hackingwithswift.com/sixty/7/5/mutating-methods)
 
