@@ -3,6 +3,7 @@
 1. :heavy_check_mark: [100 Days of SwiftUI. Day 8: Structs, properties, and methods](https://www.hackingwithswift.com/100/swiftui/8)
 2. :heavy_check_mark: [100 Days of SwiftUI. Day 9: Access control, static properties, and laziness](https://www.hackingwithswift.com/100/swiftui/9)
 3. :heavy_check_mark: [Строки, целые числа, массивы, словари и логические значения - это структуры](https://www.hackingwithswift.com/quick-start/understanding-swift/why-are-strings-structs-in-swift)
+> Это не случайно: структуры в Swift простые, быстрые и эффективные, а это значит, что мы можем создавать и уничтожать их столько, сколько нам нужно, не слишком заботясь о производительности.
 4. :heavy_check_mark: [Why using isEmpty is faster than checking count == 0](https://www.hackingwithswift.com/articles/181/why-using-isempty-is-faster-than-checking-count-0)
 
 Структуры позволяют нам создавать собственные типы данных из нескольких небольших типов. Например, вы можете объединить три строки и логическое значение и сказать, что это представляет пользователя в вашем приложении.
