@@ -31,6 +31,9 @@ struct User {
     }
 }
 
+:heavy_check_mark:
+var user = User(username: "twostraws")
+
 var user = User()
 user.username = "twostraws"
 ```
