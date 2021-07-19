@@ -1,5 +1,8 @@
 ## Struct
 
+1. :heavy_check_mark: [100 Days of SwiftUI. Day 8: Structs, properties, and methods](https://www.hackingwithswift.com/100/swiftui/8)
+2. :heavy_check_mark: [100 Days of SwiftUI. Day 9: Access control, static properties, and laziness](https://www.hackingwithswift.com/100/swiftui/9)
+
 Структуры позволяют нам создавать собственные типы данных из нескольких небольших типов. Например, вы можете объединить три строки и логическое значение и сказать, что это представляет пользователя в вашем приложении.
 
 ### Иерархия структуры
