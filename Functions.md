@@ -56,14 +56,14 @@ struct Rectangle {
 struct Rectangle {
     var width = 1
     var height = 1
-    mutating func scaleBy(value:Int) -> Int {
+    mutating func scaleBy(_ value:Int) -> Int {
         width *= value
         height *= value
     }
 }
 ```
 
-Функция фактически изменяет свойства ширины и высоты прямоугольника. Поэтому мы не можем использовать let вместо var.
+Функция фактически изменяет свойства ширины и высоты прямоугольника. Поэтому мы не можем использовать scaleBy() при let.
 
 ```swift
 let MyRect = Rectangle(width: 100, height: 100)
