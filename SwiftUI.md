@@ -39,15 +39,15 @@ var body: some View {
 
 Для того, чтобы при нажатии на button можно было переключиться на новую MVC, мы создаем NavigationLink
 
-![](https://github.com/eldaroid/pictures/blob/master/Swift/SwiftUI.png)
+<img src="https://github.com/eldaroid/pictures/blob/master/Swift/SwiftUI.png" alt="alt text" width="250" height="100">
 
 в сам код передаем нажимаемую кнопку:
 
-![](https://github.com/eldaroid/pictures/blob/master/Swift/SwiftUI2.png)
+<img src="https://github.com/eldaroid/pictures/blob/master/Swift/SwiftUI2.png" alt="alt text" width="200" height="100">
 
 в destination передаем то, куда мы хотим переключиться при нажатии:
 
-<img src="https://github.com/eldaroid/pictures/blob/master/Swift/SwiftUI3.png" alt="alt text" width="300" height="500">
+<img src="https://github.com/eldaroid/pictures/blob/master/Swift/SwiftUI3.png" alt="alt text" width="260" height="450">
 
 Таким образом, при нажатии на Turtle Rock мы переходим на развернутое его описание
 
