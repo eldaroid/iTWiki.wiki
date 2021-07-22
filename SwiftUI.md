@@ -39,11 +39,11 @@ var body: some View {
 
 Для того, чтобы при нажатии на button можно было переключиться на новую MVC, мы создаем NavigationLink
 
-<img src="https://github.com/eldaroid/pictures/blob/master/Swift/SwiftUI.png" alt="alt text" width="450" height="100">
+<img src="https://github.com/eldaroid/pictures/blob/master/Swift/SwiftUI.png" alt="alt text" width="530" height="90">
 
 в сам код передаем нажимаемую кнопку:
 
-<img src="https://github.com/eldaroid/pictures/blob/master/Swift/SwiftUI2.png" alt="alt text" width="300" height="100">
+<img src="https://github.com/eldaroid/pictures/blob/master/Swift/SwiftUI2.png" alt="alt text" width="320" height="90">
 
 в destination передаем то, куда мы хотим переключиться при нажатии:
 
