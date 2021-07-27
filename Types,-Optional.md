@@ -2,13 +2,12 @@
 static - определяет область видимости (т.е. текущую переменную можно увидеть только изнутри этого класса)
 let - определяет неизменчивость переменной:
 
-```
+```swift
 class MyClass{
     static let typeProperty = "API_KEY"
     static var instancesOfMyClass = 0
     var price = 9.99
     let id = 5
-
 }
 
 let obj = MyClass()
@@ -19,6 +18,20 @@ obj.typeProperty // error
 MyClass.typeProperty // "API_KEY"
 MyClass.instancesOfMyClass // 0
 ```
+
+> static var принадлежит самому типу, в то время как var принадлежит экземпляру (конкретному значению определенного типа) класса.
+
+```swift
+struct Car {
+    static var numberOfWheels = 4
+    var plateNumber: String
+}
+
+Car.numberOfWheels = 3
+let myCar = Car(plateNumber: "123456")
+```
+
+У всех автомобилей одинаковое количество колес. И вы можете изменить количество только у всех типов Car. Чтобы изменить номерной знак, вам нужно иметь экземпляр Car. Например, myCar.
 
 # Any & AnyObject are special types
 Эти типы обычно использовались для совместимости со старыми интерфейсами Objective-C API.
