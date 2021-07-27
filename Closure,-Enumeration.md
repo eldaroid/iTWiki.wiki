@@ -208,6 +208,17 @@ thing = "airplanes"
 
 closure() // Prints: "I love airplanes"
 
+7. Do not forget the trailing () to execute the closure
+
+```swift
+let button: UIButton = {
+  let button = UIButton(type: .system)
+  button.titleLabel?.font = UIFont.systemFont(ofSize: ViewMetrics.fontSize)
+  ...
+  return button
+}()
+```
+
 ## Enumeration
 
 1. :heavy_check_mark: [Enum explained in-depth with examples in Swift](https://www.avanderlee.com/swift/enumerations/)
