@@ -34,4 +34,14 @@ print(david.sculptor)
 ```
 >  This creates two different statues, so it prints two different sculptors
 
-
+```swift
+class Starship {
+	var maxWarp = 9.0
+}
+var voyager = Starship()
+voyager.maxWarp = 9.975
+var enterprise = voyager
+enterprise.maxWarp = 9.6
+print(voyager.maxWarp)
+print(enterprise.maxWarp)
+```
