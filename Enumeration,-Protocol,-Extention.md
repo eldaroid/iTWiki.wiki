@@ -1,4 +1,4 @@
-## Enumeration
+# Enumeration
 
 1. :heavy_check_mark: [Enum explained in-depth with examples in Swift](https://www.avanderlee.com/swift/enumerations/)
 
@@ -101,6 +101,6 @@ do {
 >
 > Swift не позволит вам случайно запустить `throws` функцию, поэтому нужно использовать do (запускает раздел кода, который может вызвать проблемы), try (используется перед каждой функцией, которая может вызвать ошибку), catch позволяет вам корректно обрабатывать ошибки;
 
-
+# Protocol
 
 
