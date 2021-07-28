@@ -19,8 +19,19 @@
 1. :heavy_check_mark: [final](https://www.hackingwithswift.com/sixty/8/4/final-classes)
 2. :heavy_check_mark: [final](https://www.hackingwithswift.com/sixty/8/4/final-classes)
 
+## This code prints the same output twice – true or false?
 
-
-
+```swift
+class Statue {
+    var sculptor = "Unknown"
+}
+var venusDeMilo = Statue()
+venusDeMilo.sculptor = "Alexandros of Antioch"
+var david = Statue()
+david.sculptor = "Michaelangelo"
+print(venusDeMilo.sculptor)
+print(david.sculptor)
+```
+>  This creates two different statues, so it prints two different sculptors
 
 
