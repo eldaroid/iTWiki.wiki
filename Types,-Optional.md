@@ -1,6 +1,8 @@
-# static let and let
+# static
+
+1. :heavy_check_mark: [Static properties and methods](https://www.hackingwithswift.com/sixty/7/11/static-properties-and-methods)
+
 static - определяет область видимости (т.е. текущую переменную можно увидеть только изнутри этого класса)
-let - определяет неизменчивость переменной:
 
 ```swift
 class MyClass{
