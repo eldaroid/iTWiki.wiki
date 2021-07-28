@@ -6,7 +6,8 @@
 > Это не случайно: структуры в Swift простые, быстрые и эффективные, а это значит, что мы можем создавать и уничтожать их столько, сколько нам нужно, не слишком заботясь о производительности.
 4. :heavy_check_mark: [Why using isEmpty is faster than checking count == 0](https://www.hackingwithswift.com/articles/181/why-using-isempty-is-faster-than-checking-count-0)
 5. :heavy_check_mark: [!!! How do Swift’s memberwise initializers work?](https://www.hackingwithswift.com/quick-start/understanding-swift/how-do-swifts-memberwise-initializers-work)
-6. :negative_squared_cross_mark: [Structs and mutation in Swift](https://chris.eidhof.nl/post/structs-and-mutation-in-swift/)
+6. :heavy_check_mark: [Why can variable properties in constant classes be changed?](https://www.hackingwithswift.com/quick-start/understanding-swift/why-can-variable-properties-in-constant-classes-be-changed)
+7. :negative_squared_cross_mark: [Structs and mutation in Swift](https://chris.eidhof.nl/post/structs-and-mutation-in-swift/)
 
 Структуры позволяют нам создавать собственные типы данных из нескольких небольших типов. Например, вы можете объединить три строки и логическое значение и сказать, что это представляет пользователя в вашем приложении.
 
