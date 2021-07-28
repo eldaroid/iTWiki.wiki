@@ -42,6 +42,8 @@ let myCar = Car(plateNumber: "123456")
 > 3. Без static ключевого слова нужно было бы создать новый экземпляр структуры только для чтения одной переменной
 >
 > 4. Если нам никогда не нужно будет создавать экземпляр структуры, то лучше использовать перечисление в таких случаях
+> 
+> 5. переменная static всегда должна иметь дефолтное значение:  `static let numberOfWheels` - error: type annotation missing in pattern. `static let numberOfWheels: Int` - error: 'static var' declaration requires an initializer expression or getter/setter specifier 
 
 # Any & AnyObject are special types
 Эти типы обычно использовались для совместимости со старыми интерфейсами Objective-C API.
