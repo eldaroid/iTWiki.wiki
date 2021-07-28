@@ -1,4 +1,5 @@
 1. :heavy_check_mark: [Creating your own classes](https://www.hackingwithswift.com/100/swiftui/10)
+2. :heavy_check_mark: [Why do classes have deinitializers and structs don’t?](https://www.hackingwithswift.com/quick-start/understanding-swift/why-do-classes-have-deinitializers-and-structs-dont)
 
 # Различия struct и class
 
