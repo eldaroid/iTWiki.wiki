@@ -72,7 +72,7 @@ NsObject - это корневой класс всех классов из OBJ-c
 
 Вторым интересным классом является NSNumber, в OBJ-c, когда вы передаете числа вокруг, вы на самом деле передаете их с помощью этого класса (ссылочного типа). Так что если вы хотите передать что-то объектно-ориентированным способом, вам нужно передать этот NSNumber. Он представляет собой любой вид чисел:  floating point, integer, anything. Это что-то вроде generic number holder, даже boolean. You can it to swift types like this: photo of lecture_NSNumber
 
----
+# Optional
 
 ## Что такое optional и какие проблемы они решают?
 
@@ -130,9 +130,47 @@ nil == .none
 
 Использование nil более общепринято и рекомендовано.
 
+## Развертывание опционала
 
+[Подробнее почитать про это. -> Beginner-> устный вопрос -> 5](https://habr.com/ru/post/449410/)
 
+**Всего 7 способов развернуть optional.**
 
+Принудительное развёртывание (**forced unwrapping**) — небезопасно.
+```
+let a: String = x!
+```
+
+Неявное развертывание при объявлении переменной — небезопасно.
+```
+var a = x!
+```
+**Optional binding** — безопасно.
+```
+if let a = x {
+  print("x was successfully unwrapped and is = \(a)")
+}
+```
+**Optional chaining** — безопасно.
+```
+let a = x?.count
+```
+**Nil coalescing operator** — безопасно.
+```
+let a = x ?? ""
+```
+Оператор **Guard** — безопасно.
+```
+guard let a = x else {
+  return
+}
+```
+**Optional pattern** — безопасно.
+```
+if case let a? = x {
+  print(a)
+}
+```
 
 
 
