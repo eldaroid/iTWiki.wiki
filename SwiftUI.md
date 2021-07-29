@@ -129,6 +129,7 @@ private func printText() -> some View {
 private var printText: some View {
      Text("text")
 }
+```
 
 ## SwiftUI + UIKit
 
