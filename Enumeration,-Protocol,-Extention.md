@@ -115,7 +115,9 @@ do {
 1. :heavy_check_mark: [Extensions](https://www.hackingwithswift.com/sixty/9/3/extensions)
 2. :heavy_check_mark: [Protocol extensions](https://www.hackingwithswift.com/sixty/9/4/protocol-extensions)
 
-Расширения позволяют вам предоставлять код внутри ваших методов, но влияют только на один тип данных - вы не можете добавить метод к множеству типов одновременно
+Расширения позволяют вам предоставлять код внутри ваших методов, но влияют только на один тип данных - вы не можете добавить метод к множеству типов одновременно.
+
+> Вы можете написать расширения для встроенных протоколов Swift, таких как [Identifiable](https://www.hackingwithswift.com/sixty/9/5/protocol-oriented-programming) или для типов ([Int](https://www.hackingwithswift.com/sixty/9/3/extensions))
 
 ### mutating
 
