@@ -72,6 +72,8 @@ Comparable (<;>) - этот тип можно проверить, чтобы у�
 1. :heavy_check_mark: [Protocol inheritance](https://www.hackingwithswift.com/sixty/9/2/protocol-inheritance)
 2. :heavy_check_mark: [When should we use protocol inheritance?](https://www.hackingwithswift.com/quick-start/understanding-swift/when-should-we-use-protocol-inheritance)
 
+Вы можете создавать протоколы поверх других протоколов, аналогично классам.
+
 > В отличие от классов, вы можете наследовать сразу от нескольких протоколов, прежде чем добавлять свои собственные настройки поверх них.
 
 ## Protocol-oriented programming (POP)
