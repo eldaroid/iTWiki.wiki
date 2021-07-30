@@ -59,8 +59,6 @@ var user = User(name: "Alan", yearsActive: 32)
 ---
 ## Protocol
 
-1. :heavy_check_mark: [Protocol extensions](https://www.hackingwithswift.com/sixty/9/4/protocol-extensions)
-
 ### встроенные протоколы
 
 Equatable (==) - that not actually built into Swift or anything. All that does is look for this method. So any two, any class can use can do == as long as you implements this protocol. So this protocol is required to make the Hashable work, but it also makes the == operator work. 
@@ -76,8 +74,12 @@ Comparable (<;>) - этот тип можно проверить, чтобы у�
 
 > В отличие от классов, вы можете наследовать сразу от нескольких протоколов, прежде чем добавлять свои собственные настройки поверх них.
 
+## Protocol-oriented programming
 
-
+1. :heavy_check_mark: [Protocol extensions](https://www.hackingwithswift.com/sixty/9/4/protocol-extensions)
+2. :heavy_check_mark: [When are protocol extensions useful in Swift?](https://www.hackingwithswift.com/quick-start/understanding-swift/when-are-protocol-extensions-useful-in-swift)
+3. :heavy_check_mark: [Protocol-oriented programming](https://www.hackingwithswift.com/sixty/9/5/protocol-oriented-programming)
+4. :heavy_check_mark: [How is protocol-oriented programming different from object-oriented programming?](https://www.hackingwithswift.com/quick-start/understanding-swift/how-is-protocol-oriented-programming-different-from-object-oriented-programming)
 
 
 
