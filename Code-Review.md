@@ -4,6 +4,16 @@
 
 3. @State вставлять во все то, что изменяется.
 
+4. Атомарность текста
+
+Было: `Text(viewModel.showWarning ? AssessmentStrings.totalAssessmentCommentWarning : "")`
+
+Сообщение лучше вынести в отдельный var, что бы поддержать атомарность, например
+```swift
+var warning: String {
+ viewModel.showWarning ? AssessmentStrings.totalAssessmentCommentWarning : ""
+}
+```
 
 
 
