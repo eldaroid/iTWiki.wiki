@@ -82,4 +82,5 @@ Comparable (<;>) - этот тип можно проверить, чтобы у�
 4. :heavy_check_mark: [!!!How is protocol-oriented programming different from object-oriented programming?](https://www.hackingwithswift.com/quick-start/understanding-swift/how-is-protocol-oriented-programming-different-from-object-oriented-programming)
 5. :negative_squared_cross_mark: [WWDC15: Protocol-Oriented Programming in Swift](https://developer.apple.com/videos/play/wwdc2015/408/)
 
+> Вы можете написать расширения для встроенных протоколов Swift, таких как [Identifiable](https://www.hackingwithswift.com/sixty/9/5/protocol-oriented-programming) и тд.
 
