@@ -114,5 +114,5 @@ do {
 
 1. :heavy_check_mark: [Extensions](https://www.hackingwithswift.com/sixty/9/3/extensions)
 
-
+> Swift не позволяет добавлять stored свойства в расширения, поэтому вместо этого вы должны использовать computed свойства
 
