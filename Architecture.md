@@ -10,6 +10,8 @@ MVC - архитектура вашего приложения. Единстве
 
 # MVVM [Model-View-ViewModel](https://www.toptal.com/ios/swift-tutorial-introduction-to-mvvm#:~:text=MVVM%20To%20the%20Rescue) (представлен Microsoft в 2005г.)
 
+1. :negative_squared_cross_mark: [Modern MVVM iOS App Architecture with Combine and SwiftUI](https://www.vadimbulavin.com/modern-mvvm-ios-app-architecture-with-combine-and-swiftui/)
+
 Наверняка вы уже успели столкнуться с тем, что ViewController в паттерне MVC принимает много обязанностей и начинает "разбухать", так как на него взваливается слишком много работы. Паттерн MVVM, который пришла на помощь "разбухающему" MVC.
 
 Наш Controller присоединяется к View:
