@@ -15,5 +15,28 @@ var warning: String {
 }
 ```
 
+5. some View
 
+Вместо использования `func() -> some View`:
+
+```swift
+extension View {
+    public func eraseToAnyView() -> AnyView {
+        AnyView(self)
+    }
+}
+
+private func printText() -> some View {
+    return Text("text").eraseToAnyView()
+}
+```
+
+Нужно использовать: `var: some View` с `@ViewBuilder`, который позволит избавиться от erase'ов
+
+```swift
+@ViewBuilder
+private var printText: some View {
+     Text("text")
+}
+```
 
