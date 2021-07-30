@@ -58,11 +58,16 @@ var user = User(name: "Alan", yearsActive: 32)
 
 ---
 ## Protocol
-That not actually built into Swift or anything. All that does is look for this method. So any two, any class can use can do == as long as you implements this protocol. So this protocol is required to make the Hashable work, but it also makes the == operator work. 
+
+== - that not actually built into Swift or anything. All that does is look for this method. So any two, any class can use can do == as long as you implements this protocol. So this protocol is required to make the Hashable work, but it also makes the == operator work. 
 
 
+### Protocol inheritance
 
+1. :heavy_check_mark: [Protocol inheritance](https://www.hackingwithswift.com/sixty/9/2/protocol-inheritance)
+2. :heavy_check_mark: [When should we use protocol inheritance?](https://www.hackingwithswift.com/quick-start/understanding-swift/when-should-we-use-protocol-inheritance)
 
+> В отличие от классов, вы можете наследовать сразу от нескольких протоколов, прежде чем добавлять свои собственные настройки поверх них.
 
 
 
