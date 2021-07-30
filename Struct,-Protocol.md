@@ -80,6 +80,6 @@ Comparable (<;>) - этот тип можно проверить, чтобы у�
 2. :heavy_check_mark: [When are protocol extensions useful in Swift?](https://www.hackingwithswift.com/quick-start/understanding-swift/when-are-protocol-extensions-useful-in-swift)
 3. :heavy_check_mark: [Protocol-oriented programming](https://www.hackingwithswift.com/sixty/9/5/protocol-oriented-programming)
 4. :heavy_check_mark: [!!!How is protocol-oriented programming different from object-oriented programming?](https://www.hackingwithswift.com/quick-start/understanding-swift/how-is-protocol-oriented-programming-different-from-object-oriented-programming)
-
+5. :negative_squared_cross_mark: [WWDC15: Protocol-Oriented Programming in Swift](https://developer.apple.com/videos/play/wwdc2015/408/)
 
 
