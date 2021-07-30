@@ -74,7 +74,7 @@ Comparable (<;>) - этот тип можно проверить, чтобы у�
 
 > В отличие от классов, вы можете наследовать сразу от нескольких протоколов, прежде чем добавлять свои собственные настройки поверх них.
 
-## Protocol-oriented programming
+## Protocol-oriented programming (POP)
 
 1. :heavy_check_mark: [Protocol extensions](https://www.hackingwithswift.com/sixty/9/4/protocol-extensions)
 2. :heavy_check_mark: [When are protocol extensions useful in Swift?](https://www.hackingwithswift.com/quick-start/understanding-swift/when-are-protocol-extensions-useful-in-swift)
