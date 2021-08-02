@@ -159,6 +159,9 @@ if let a = x {
   print("x was successfully unwrapped and is = \(a)")
 }
 ```
+
+> x обязательно должен быть опционалом. x: String - ошибка компиляции, x: String? - корректно
+
 **Optional chaining** — безопасно.
 ```
 let a = x?.count
