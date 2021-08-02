@@ -123,7 +123,9 @@ if let a = x {
 }
 ```
 > x обязательно должен быть опционалом. x: String - ошибка компиляции, x: String? - корректно
+
 Оператор **Guard** — безопасно.
+
 1. :heavy_check_mark: [Unwrapping with guard](https://www.hackingwithswift.com/sixty/10/3/unwrapping-with-guard)
 ```
 guard let a = x else {
