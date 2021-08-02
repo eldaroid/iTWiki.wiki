@@ -124,8 +124,12 @@ var a: Int! = nil
 2. :heavy_check_mark: [Why is optional chaining so important?](https://www.hackingwithswift.com/quick-start/understanding-swift/why-is-optional-chaining-so-important)
 
 ```swift
-let a = x?.count
+let names = ["John", "Paul", "George", "Ringo"]
+let beatle = names.first?.uppercased()
 ```
+
+`first` вернет первое имя массива если оно есть или вернет nil. Если она вернет nil, то Swift не будет пытаться использовать `uppercased()` и сразу установит `beatle` = nil
+
 **Optional binding** — безопасно.
 ```swift
 if let a = x {
