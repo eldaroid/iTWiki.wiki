@@ -59,6 +59,13 @@ var user = User(name: "Alan", yearsActive: 32)
 ---
 ## Protocol
 
+1. :heavy_check_mark: [100 Days of SwiftUI. Day 11](https://www.hackingwithswift.com/100/swiftui/11)
+
+Протоколы позволяют нам определять минимально необходимую функциональность, как должны работать структуры, классы и перечисления, но не предоставляют внутренний код
+
+> Мы не можем создавать экземпляры этого протокола - это описание того, что мы хотим, а не то, что мы можем создать и использовать напрямую
+> В swift невозможно создавать свойства протоколу, которые будут только { set }
+
 ### встроенные протоколы
 
 Equatable (==) - that not actually built into Swift or anything. All that does is look for this method. So any two, any class can use can do == as long as you implements this protocol. So this protocol is required to make the Hashable work, but it also makes the == operator work 
