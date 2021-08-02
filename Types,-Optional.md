@@ -104,10 +104,11 @@ nil == .none
 **Всего 7 способов развернуть optional.**
 
 Принудительное развёртывание (**forced unwrapping**) — небезопасно.
+
+1. :heavy_check_mark: [Force unwrapping](https://www.hackingwithswift.com/sixty/10/4/force-unwrapping)
 ```
 let a: String = x!
 ```
-
 Неявное развертывание при объявлении переменной — небезопасно.
 ```
 var a = x!
