@@ -75,6 +75,8 @@ NsObject - это корневой класс всех классов из OBJ-c
 # Optional
 
 1. :heavy_check_mark: [100 Days of SwiftUI. Day 12](https://www.hackingwithswift.com/100/swiftui/12)
+2. :heavy_check_mark: [Unwrapping optionals](https://www.hackingwithswift.com/sixty/10/2/unwrapping-optionals)
+3. 
 
 ## Что такое optional и какие проблемы они решают?
 
@@ -122,7 +124,11 @@ if case let a? = x {
   print(a)
 }
 
-## В чём разница между nil и .none?
+## nil
+
+Нулевые ссылки - буквально, когда переменная не имеет значения - были изобретены Тони Хоаром еще в 1965 году. Когда его спросили о нем в ретроспективе, он сказал: «Я называю это своей ошибкой на миллиард долларов», потому что они приводят к очень большому количеству проблем.
+
+### В чём разница между nil и .none?
 
 Нет никакой разницы, Optional.none (кратко .none) и nil эквивалентны.
 Фактически, следующий оператор вернёт true:
