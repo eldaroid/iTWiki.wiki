@@ -140,6 +140,10 @@ guard let a = x else {
 > 2) развернутый необязательный параметр остается пригодным для использования после guard кода.
 
 **Nil coalescing operator** — безопасно.
+
+1. :heavy_check_mark: [Nil coalescing](https://www.hackingwithswift.com/sixty/10/6/nil-coalescing)
+2. :heavy_check_mark: [When should you use nil coalescing in Swift?](https://www.hackingwithswift.com/quick-start/understanding-swift/when-should-you-use-nil-coalescing-in-swift)
+
 ```
 let a = x ?? ""
 ```
