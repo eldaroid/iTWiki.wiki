@@ -112,8 +112,14 @@ nil == .none
 let a: String = x!
 ```
 Неявное развертывание при объявлении переменной — небезопасно.
+
+1. :heavy_check_mark: [Implicitly unwrapped optionals](https://www.hackingwithswift.com/sixty/10/5/implicitly-unwrapped-optionals)
+2. :heavy_check_mark: [Why does Swift need both implicitly unwrapped optionals and regular optionals?](https://www.hackingwithswift.com/quick-start/understanding-swift/why-does-swift-need-both-implicitly-unwrapped-optionals-and-regular-optionals)
+
 ```
 var a = x!
+---
+var a: Int! = nil
 ```
 **Optional chaining** — безопасно.
 ```
