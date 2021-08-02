@@ -115,7 +115,7 @@ let a: String = x!
 
 ```swift
 var a = x!
----
+--или--
 var a: Int! = nil
 ```
 **Optional chaining** — безопасно.
@@ -152,6 +152,15 @@ let a = first() ?? second() ?? ""
 ```
 
 Это запустит first(), и если это вернет nil, попытается запустить second(), и если это вернет nil, тогда будет использоваться пустая строка.
+
+> Чтение ключа словаря всегда будет возвращать nil если такого ключа нет, поэтому вы можете использовать здесь nil coalescing:
+
+```swift
+let scores = ["Picard": 800, "Data": 7000, "Troi": 900]
+let crusherScore = scores["Crusher"] ?? 0
+--или--
+let crusherScore = scores["Crusher", default: 0]
+```
 
 **Optional pattern** — безопасно.
 ```swift
