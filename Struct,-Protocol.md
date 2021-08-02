@@ -61,9 +61,11 @@ var user = User(name: "Alan", yearsActive: 32)
 
 ### встроенные протоколы
 
-Equatable (==) - that not actually built into Swift or anything. All that does is look for this method. So any two, any class can use can do == as long as you implements this protocol. So this protocol is required to make the Hashable work, but it also makes the == operator work. 
+Equatable (==) - that not actually built into Swift or anything. All that does is look for this method. So any two, any class can use can do == as long as you implements this protocol. So this protocol is required to make the Hashable work, but it also makes the == operator work 
 
 Comparable (<;>) - этот тип можно проверить, чтобы узнать, больше ли он или меньше, чем у другого экземпляра того же типа
+
+CaseIterable - Swift сгенерирует специальное allCases свойство массива для вашего перечисления, которое будет содержать все случаи в том порядке, в котором они были определены
 
 > Вместо того, чтобы копировать всю функциональность Equatable в Comparable, Swift просто использует наследование протоколов, чтобы наследовать Comparable от Equatable
 
