@@ -67,6 +67,8 @@ Comparable (<;>) - этот тип можно проверить, чтобы у�
 
 CaseIterable - Swift сгенерирует специальное allCases свойство массива для вашего перечисления, которое будет содержать все случаи в том порядке, в котором они были определены
 
+1. :heavy_check_mark: [CaseIterable](https://www.hackingwithswift.com/quick-start/understanding-swift/when-should-you-force-unwrap-optionals-in-swift#:~:text=conform%20to%20the%20CaseIterable)
+
 > Вместо того, чтобы копировать всю функциональность Equatable в Comparable, Swift просто использует наследование протоколов, чтобы наследовать Comparable от Equatable
 
 ### Protocol inheritance
