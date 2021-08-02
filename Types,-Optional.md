@@ -112,28 +112,29 @@ let a: String = x!
 ```
 var a = x!
 ```
+**Optional chaining** — безопасно.
+```
+let a = x?.count
+```
 **Optional binding** — безопасно.
 ```
 if let a = x {
   print("x was successfully unwrapped and is = \(a)")
 }
 ```
-
 > x обязательно должен быть опционалом. x: String - ошибка компиляции, x: String? - корректно
-
-**Optional chaining** — безопасно.
-```
-let a = x?.count
-```
-**Nil coalescing operator** — безопасно.
-```
-let a = x ?? ""
-```
 Оператор **Guard** — безопасно.
+1. :heavy_check_mark: [Unwrapping with guard](https://www.hackingwithswift.com/sixty/10/3/unwrapping-with-guard)
 ```
 guard let a = x else {
   return
 }
+```
+> Альтернатива if let - это guard let, которая также разворачивает опционалы. Отличия: 1) guard let развертывает элемент с использованием return, который означает, что вы выйдете из функции, цикла или условия, в котором вы его использовали. 2) развернутый необязательный параметр остается пригодным для использования после guard кода.
+
+**Nil coalescing operator** — безопасно.
+```
+let a = x ?? ""
 ```
 **Optional pattern** — безопасно.
 ```
@@ -141,7 +142,3 @@ if case let a? = x {
   print(a)
 }
 ```
-
-
-
-
