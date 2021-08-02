@@ -107,7 +107,7 @@ nil == .none
 
 1. :heavy_check_mark: [Force unwrapping](https://www.hackingwithswift.com/sixty/10/4/force-unwrapping)
 2. :heavy_check_mark: [Когда следует принудительно развернуть опции в Swift?](https://www.hackingwithswift.com/quick-start/understanding-swift/when-should-you-force-unwrap-optionals-in-swift)
-3. :heavy_check_mark: [Swift: Banning force unwrapping optionals](https://blog.timac.org/2017/0628-swift-banning-force-unwrapping-optionals/)
+3. :negative_squared_cross_mark: [Swift: Banning force unwrapping optionals](https://blog.timac.org/2017/0628-swift-banning-force-unwrapping-optionals/)
 ```
 let a: String = x!
 ```
