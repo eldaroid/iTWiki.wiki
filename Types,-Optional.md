@@ -148,8 +148,11 @@ guard let a = x else {
 2. :heavy_check_mark: [When should you use nil coalescing in Swift?](https://www.hackingwithswift.com/quick-start/understanding-swift/when-should-you-use-nil-coalescing-in-swift)
 
 ```swift
-let a = x ?? ""
+let a = first() ?? second() ?? ""
 ```
+
+Это запустит first(), и если это вернет nil, попытается запустить second(), и если это вернет nil, тогда будет использоваться пустая строка.
+
 **Optional pattern** — безопасно.
 ```swift
 if case let a? = x {
