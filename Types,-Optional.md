@@ -94,7 +94,6 @@ Swift расширил концепцию «отсутствия значени�
 
 nil == .none
 
-
 Использование nil более общепринято и рекомендовано.
 
 ## Развертывание опционала
@@ -108,7 +107,7 @@ nil == .none
 1. :heavy_check_mark: [Force unwrapping](https://www.hackingwithswift.com/sixty/10/4/force-unwrapping)
 2. :heavy_check_mark: [Когда следует принудительно развернуть опции в Swift?](https://www.hackingwithswift.com/quick-start/understanding-swift/when-should-you-force-unwrap-optionals-in-swift)
 3. :negative_squared_cross_mark: [Swift: Banning force unwrapping optionals](https://blog.timac.org/2017/0628-swift-banning-force-unwrapping-optionals/)
-```
+```swift
 let a: String = x!
 ```
 Неявное развертывание при объявлении переменной — небезопасно.
@@ -116,17 +115,17 @@ let a: String = x!
 1. :heavy_check_mark: [Implicitly unwrapped optionals](https://www.hackingwithswift.com/sixty/10/5/implicitly-unwrapped-optionals)
 2. :heavy_check_mark: [Why does Swift need both implicitly unwrapped optionals and regular optionals?](https://www.hackingwithswift.com/quick-start/understanding-swift/why-does-swift-need-both-implicitly-unwrapped-optionals-and-regular-optionals)
 
-```
+```swift
 var a = x!
 ---
 var a: Int! = nil
 ```
 **Optional chaining** — безопасно.
-```
+```swift
 let a = x?.count
 ```
 **Optional binding** — безопасно.
-```
+```swift
 if let a = x {
   print("x was successfully unwrapped and is = \(a)")
 }
@@ -136,7 +135,7 @@ if let a = x {
 Оператор **Guard** — безопасно.
 
 1. :heavy_check_mark: [Unwrapping with guard](https://www.hackingwithswift.com/sixty/10/3/unwrapping-with-guard)
-```
+```swift
 guard let a = x else {
   return
 }
@@ -150,11 +149,11 @@ guard let a = x else {
 1. :heavy_check_mark: [Nil coalescing](https://www.hackingwithswift.com/sixty/10/6/nil-coalescing)
 2. :heavy_check_mark: [When should you use nil coalescing in Swift?](https://www.hackingwithswift.com/quick-start/understanding-swift/when-should-you-use-nil-coalescing-in-swift)
 
-```
+```swift
 let a = x ?? ""
 ```
 **Optional pattern** — безопасно.
-```
+```swift
 if case let a? = x {
   print(a)
 }
