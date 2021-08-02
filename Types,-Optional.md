@@ -119,6 +119,10 @@ var a = x!
 var a: Int! = nil
 ```
 **Optional chaining** — безопасно.
+
+1. :heavy_check_mark: [Optional chaining](https://www.hackingwithswift.com/sixty/10/7/optional-chaining)
+2. :heavy_check_mark: [Why is optional chaining so important?](https://www.hackingwithswift.com/quick-start/understanding-swift/why-is-optional-chaining-so-important)
+
 ```swift
 let a = x?.count
 ```
