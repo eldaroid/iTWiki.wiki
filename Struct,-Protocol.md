@@ -55,6 +55,13 @@ var user = User(name: "Alan", yearsActive: 32)
 ### Failable initializer
 
 1. :heavy_check_mark: [Failable initializers](https://www.hackingwithswift.com/sixty/10/9/failable-initializers)
+```swift
+let str = "5"
+let num = Int(str)
+print(num) // Optional(5)
+```
+
+У нас `num: String? = Optional(5)`, потому что str может быть не 5, тогда будет равен `num = nil`. Можно самостоятельно написать такой инициализатор, используя `init?()`.
 
 ## Иерархия структуры
 
