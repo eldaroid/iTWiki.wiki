@@ -71,6 +71,7 @@ print(description) // The image type gif is animatable, and also an image.
 2. :heavy_check_mark: [When should you write throwing functions?](https://www.hackingwithswift.com/quick-start/understanding-swift/when-should-you-write-throwing-functions)
 3. :heavy_check_mark: [Running throwing functions](https://www.hackingwithswift.com/sixty/5/9/running-throwing-functions)
 4. :heavy_check_mark: [Why does Swift make us use try before every throwing function?](https://www.hackingwithswift.com/quick-start/understanding-swift/why-does-swift-make-us-use-try-before-every-throwing-function)
+5. :heavy_check_mark: [Optional try](https://www.hackingwithswift.com/sixty/10/8/optional-try)
 
 Пример, [взятый отсюда](https://www.hackingwithswift.com/sixty/5/8/writing-throwing-functions): 
 
