@@ -51,6 +51,11 @@ struct User {
 
 var user = User(name: "Alan", yearsActive: 32)
 ```
+
+### Failable initializer
+
+1. :heavy_check_mark: [Failable initializers](https://www.hackingwithswift.com/sixty/10/9/failable-initializers)
+
 ## Иерархия структуры
 
 Если нам необходимо использовать структуру в другой области видимости и по иерархии выше, то нам необходимо использовать `import Assessment` там, где мы будем использовать эту структуру. 
