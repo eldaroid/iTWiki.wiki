@@ -72,3 +72,41 @@ let MyRect = Rectangle(width: 100, height: 100)
 MyRect.scaleBy(3)
 ```
 Будет ошибка компиляции, потому что мы пытаемся константную переменную изменить.
+
+### throw/throws
+
+1. :heavy_check_mark: [Working with throwing functions in Swift](https://www.donnywals.com/working-with-throwing-functions-in-swift/)
+2. :heavy_check_mark: [When should you write throwing functions?](https://www.hackingwithswift.com/quick-start/understanding-swift/when-should-you-write-throwing-functions)
+3. :heavy_check_mark: [Running throwing functions](https://www.hackingwithswift.com/sixty/5/9/running-throwing-functions)
+4. :heavy_check_mark: [Why does Swift make us use try before every throwing function?](https://www.hackingwithswift.com/quick-start/understanding-swift/why-does-swift-make-us-use-try-before-every-throwing-function)
+5. :heavy_check_mark: [Optional try](https://www.hackingwithswift.com/sixty/10/8/optional-try)
+
+Пример, [взятый отсюда](https://www.hackingwithswift.com/sixty/5/8/writing-throwing-functions): 
+
+```swift
+enum PasswordError: Error {
+    case obvious
+}
+
+func checkPassword(_ password: String) throws -> Bool {
+    if password == "password" {
+        throw PasswordError.obvious
+    }
+
+    return true
+}
+
+do {
+    try checkPassword("password")
+    print("That password is good!")
+} catch {
+    print("You can't use that password.") // You can't use that password.
+}
+```
+
+> Обязательно должен быть `Error` протокол у enum;
+>
+> Обратить внимание где пишется `throws`, а где `throw`;
+>
+> Swift не позволит вам случайно запустить `throws` функцию, поэтому нужно использовать do (запускает раздел кода, который может вызвать проблемы), try (используется перед каждой функцией, которая может вызвать ошибку), catch позволяет вам корректно обрабатывать ошибки;
+
