@@ -69,7 +69,7 @@ print(num) // Optional(5)
 И саму структуру поменять на `public struct`, а также внутри использовать `public init() {}` + SwiftUI `public var body: some View`
 
 ---
-## Protocol
+## Protocol (интерфейс)
 
 1. :heavy_check_mark: [100 Days of SwiftUI. Day 11](https://www.hackingwithswift.com/100/swiftui/11)
 
