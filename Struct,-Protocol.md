@@ -80,11 +80,17 @@ print(num) // Optional(5)
 
 ### встроенные протоколы
 
-Equatable (==) - that not actually built into Swift or anything. All that does is look for this method. So any two, any class can use can do == as long as you implements this protocol. So this protocol is required to make the Hashable work, but it also makes the == operator work 
+Equatable (==) - это на самом деле не встроено в Swift или что-то еще. Любые два, любой класс может использовать ==, если вы реализуете этот протокол. Таким образом, этот протокол необходим для работы Hashable, но он также заставляет работать оператор ==.
 
-Comparable (<;>) - этот тип можно проверить, чтобы узнать, больше ли он или меньше, чем у другого экземпляра того же типа
+Comparable (>/<) - этот тип можно проверить, чтобы узнать, больше ли он или меньше, чем у другого экземпляра того же типа
 
 CaseIterable - Swift сгенерирует специальное allCases свойство массива для вашего перечисления, которое будет содержать все случаи в том порядке, в котором они были определены
+
+Identifiable (ForEach(array, id: \.id) - UUID) - уникальный
+
+> C enumerated нужно будет использовать `id: \.element` или `id: \.offset` (вместо id: \.id), поскольку эти два модификатора используются с кортежами.
+
+Hashable
 
 1. :heavy_check_mark: [CaseIterable](https://www.hackingwithswift.com/quick-start/understanding-swift/when-should-you-force-unwrap-optionals-in-swift#:~:text=conform%20to%20the%20CaseIterable)
 
