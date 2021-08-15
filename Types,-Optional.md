@@ -45,6 +45,12 @@ let myCar = Car(plateNumber: "123456")
 > 
 > 5. переменная static всегда должна иметь дефолтное значение:  `static let numberOfWheels` - error: type annotation missing in pattern. `static let numberOfWheels: Int` - error: 'static var' declaration requires an initializer expression or getter/setter specifier 
 
+# Float or Double
+
+1. :heavy_check_mark: [Types of Data](https://www.hackingwithswift.com/read/0/3/types-of-data#:~:text=Float%20and%20Double)
+
+Cледует использовать официальную рекомендацию Apple, `Double` потому что она имеет наивысшую точность.
+
 # Any & AnyObject are special types
 Эти типы обычно использовались для совместимости со старыми интерфейсами Objective-C API.
 Переменные типа Any может содержать что-то любого типа (AnyObject содержит только классы).
