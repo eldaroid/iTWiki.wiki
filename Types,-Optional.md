@@ -144,6 +144,20 @@ if let a = x {
 ```
 > x обязательно должен быть опционалом. x: String - ошибка компиляции, x: String? - корректно
 
+```swift
+func yearAlbumReleased(name: String) -> Int? {
+    if name == "Red" { return 2012 } else { return nil }
+}
+
+var year = yearAlbumReleased(name: "Red")
+
+if year == nil {
+    print("There was an error")
+} else {
+    print("It was released in \(year)") // "It was released in Optional(2012)", потому что это не то же саме что и if let year = year { print("There wasn't an error") }
+}
+```
+
 Оператор **Guard** — безопасно.
 
 1. :heavy_check_mark: [Unwrapping with guard](https://www.hackingwithswift.com/sixty/10/3/unwrapping-with-guard)
