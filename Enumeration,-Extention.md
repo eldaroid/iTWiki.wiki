@@ -1,4 +1,4 @@
-# Enumeration
+# Enumeration (value type - тип значения)
 
 1. :heavy_check_mark: [Enum explained in-depth with examples in Swift](https://www.avanderlee.com/swift/enumerations/)
 
